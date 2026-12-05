@@ -39,3 +39,22 @@ Wybrane referencje w razie kolejnej przebudowy bukietów (SID w hex):
 - UHD/4K 2, 3 i 6: HotBird 4K1 (pokaz), Museum 4K i TravelXP 4K. Nie podstawiać programu z innej stacji lub innej wersji regionalnej.
 - Polsat Box 185 i 218–222: PPV, test17011, dwie plansze Dla Abonentow, MTV Commercial i oznaczona jako dane usługa Polsat Sport HD (SID 3102). Zachowano pozycje i nie przypisano im cudzej ramówki.
 - Test odbioru: po instalacji zobaczyć, czy wybrane stacje grają, pokazują picon i po przełączeniu na kanał mają program „teraz/następnie” oraz dalsze pozycje. Jeśli nie, odróżnić DVB EIT od dopasowania w EPGImport.
+
+## Druga korekta po zdjęciach z tunera
+
+W bukiecie CANAL+ cztery pozycje przełączono na główne referencje tego
+samego programu. Inne warianty, w tym BBC Brit, który na zdjęciu już
+pokazywał program, pozostały na swoich pozycjach.
+
+| Pozycja | Kanał | Zmiana SID (hex) | TSID/ONID (hex) |
+| --- | --- | --- | --- |
+| 238 | BBC Brit | 07E6 → 07D6 | 22C4 / 13E |
+| 240 | BBC Lifestyle HD | 07E5 → 07DB | 22C4 / 13E |
+| 246 | Water Planet | 423D → 423E | 3DB8 / 13E |
+| 247 | BBC CBeebies | 07E3 → 07D9 | 22C4 / 13E |
+
+Pomiary: [12475 H](https://en.kingofsat.net/tp316) i
+[11662 V](https://en.kingofsat.net/tp258). Dla CTV zdjęcie potwierdza prawidłowy
+odbiór i picon przy pustym EPG. Dla tej emisji i dla Museum 4K oraz TravelXP
+4K następna ścieżka to zweryfikowane źródło XMLTV, bez zmieniania referencji.
+Status ramówki na tunerze wymaga ponownego testu.
