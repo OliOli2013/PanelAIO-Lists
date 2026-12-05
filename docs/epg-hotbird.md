@@ -58,3 +58,12 @@ Pomiary: [12475 H](https://en.kingofsat.net/tp316) i
 odbiór i picon przy pustym EPG. Dla tej emisji i dla Museum 4K oraz TravelXP
 4K następna ścieżka to zweryfikowane źródło XMLTV, bez zmieniania referencji.
 Status ramówki na tunerze wymaga ponownego testu.
+
+### Opcjonalny import brakującej ramówki
+
+[Dodatek AIO dla EPGImport](../extras/AIO_EPGImport_Hot_Bird.zip) przypisuje
+ramówkę CTV i Biełsatu z [EPG.OVH](https://epg.ovh/), a Museum 4K i TravelXP 4K
+z [Rytec Misc](https://github.com/oe-alliance/EPGImport-Sources/blob/main/rytec.sources.xml).
+Bez ingerencji w listy i picony. Są to mapowania, nie kopia danych XMLTV.
+Instrukcja w README.txt w ZIP. Cztery identyfikatory mają bieżące audycje
+w pobranych źródłach w dniu 05.12.2026; test na tunerze pozostaje otwarty.
