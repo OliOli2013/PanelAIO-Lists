@@ -1,4 +1,8 @@
-# Listy kanałów AIO Team dla Enigma2
+# PanelAIO-Lists: katalog list kanałów dla Enigma2
+
+Repozytorium zawiera autorskie listy **AIO Team** oraz listy innych twórców, udostępniane za zgodą opiekuna repozytorium. Wszystkie pliki ZIP są w katalogu [`archives/`](archives/), a autorzy poszczególnych pozycji są wskazani w [katalogu AIO Panel](manifest.json).
+
+## Listy AIO Team
 
 Wybierz listę według satelitów, które odbiera Twój tuner. Jeśli odbierasz tylko Hot Birda, wybierz pierwszy wariant.
 
@@ -12,6 +16,10 @@ Wybierz listę według satelitów, które odbiera Twój tuner. Jeśli odbierasz 
 
 **Nie wiesz, które satelity odbierasz?** [Sprawdź, jak dobrać listę w AIO TunerHub](https://aio-iptv-projekt.pages.dev/start-here#lista-kanalow).
 
-## Co się zmieniło?
+### Aktualizacje list AIO Team
 
-Listy sprawdzamy codziennie o **03:00 czasu polskiego**. Nowe wydanie publikujemy, gdy potwierdzimy zmiany. Datę ostatniego wydania i krótką listę zmian znajdziesz w [statusie nocnych kontroli AIO Team](docs/status-list-aio.md), a na tunerze w bukiecie **AIO - Aktualne zmiany**.
+Te trzy listy sprawdzamy codziennie o **03:00 czasu polskiego**. Nowe wydanie publikujemy, gdy potwierdzimy zmiany. Datę ostatniego wydania i krótką listę zmian znajdziesz w [statusie nocnych kontroli AIO Team](docs/status-list-aio.md), a na tunerze w bukiecie **AIO - Aktualne zmiany**.
+
+## Listy innych autorów
+
+[Przejrzyj archiwum list](archives/). Wybierz zestaw pasujący do Twojej anteny i kieruj się nazwą, datą oraz opisem wydania danego autora. Harmonogram o **03:00** dotyczy wyłącznie list AIO Team.
