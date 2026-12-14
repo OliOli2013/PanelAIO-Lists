@@ -6,9 +6,13 @@ Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwier
 
 | Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów |
 | --- | --- | --- | --- |
-| Hot Bird 13°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 14.12.2026 | 14.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 14.12.2026 | 14.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 14.12.2026 | 14.12.2026 |
+| Hot Bird 13°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 15.12.2026 | 14.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 15.12.2026 | 14.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 15.12.2026 | 14.12.2026 |
+
+### Poprawka wydania (15.12.2026)
+
+We wszystkich trzech wariantach usunięto bukiet „AIO - TEST/Techniczne” po zgłoszeniu awarii. Pozostałe bukiety, dane kanałów satelitarnych, IPTV, kamery i radio są bez zmian.
 
 ### Wynik kontroli
 
