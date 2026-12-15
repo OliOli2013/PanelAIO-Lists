@@ -19,16 +19,16 @@
     "id": "polska_13e_19e_aio_panel",
     "name": "Polska 13E 19.2E",
     "author": "AIO Team",
-    "version": "2026-12-15",
-    "description": "15.12.2026: usunięto bukiet AIO - TEST/Techniczne po zgłoszeniu awarii. Pozostałe kanały i bukiety, w tym IPTV, kamery oraz radio, bez zmian.",
+    "version": "2026-12-16",
+    "description": "16.12.2026: Astra 19,2°E: TELEGOLD ALT na 12 633 H; usunięto stare wpisy Canal Sur Andalucía i Canal 24 Horas z 11 156 V. Ich działające referencje na 10 847 V zachowano. Źródła: KingOfSat, SatIndex, Nowsat i TELEGOLD.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_AIO_Panel.zip"
   },
   {
     "id": "polska_13e_19e_16e_23e_aio_panel",
     "name": "Polska 13E 19.2E 16E 23E",
     "author": "AIO Team",
-    "version": "2026-12-15",
-    "description": "15.12.2026: usunięto bukiet AIO - TEST/Techniczne po zgłoszeniu awarii. Pozostałe kanały i bukiety, w tym IPTV, kamery oraz radio, bez zmian.",
+    "version": "2026-12-16",
+    "description": "16.12.2026: Astra 19,2°E: TELEGOLD ALT na 12 633 H; usunięto stare wpisy Canal Sur Andalucía i Canal 24 Horas z 11 156 V. Ich działające referencje na 10 847 V zachowano. Źródła: KingOfSat, SatIndex, Nowsat i TELEGOLD.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip"
   },
   {
