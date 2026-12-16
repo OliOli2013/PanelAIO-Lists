@@ -2,13 +2,13 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
-**Kontrola nocna: 16.12.2026, 00:00 czasu polskiego.**
+**Kontrola nocna: 17.12.2026, 00:00 czasu polskiego.**
 
 | Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów |
 | --- | --- | --- | --- |
 | Hot Bird 13°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 15.12.2026 | 14.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: zmieniono nazwę TELEGOLD i usunięto dwie nieczynne kopie. | 16.12.2026 | 16.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: zmieniono nazwę TELEGOLD i usunięto dwie nieczynne kopie. | 16.12.2026 | 16.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+. | 17.12.2026 | 17.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+. | 17.12.2026 | 17.12.2026 |
 
 ### Poprawka wydania (15.12.2026)
 
@@ -16,12 +16,11 @@ We wszystkich trzech wariantach usunięto bukiet „AIO - TEST/Techniczne” po 
 
 ### Wynik kontroli
 
-- **13°E:** HotBird 4K1 wrócił do UHD według SatIndex; referencja nie zmieniła się. Nie wprowadzono usunięć przy niejednoznacznych wykazach.
-- **19,2°E:** zaktualizowano nazwę `TELEGOLD SD` na `TELEGOLD ALT` na 12 633 H (SID 12604); pozostałe emisje TELEGOLD pozostawiono bez zmian. Z bazy usług usunięto stare, nieużywane w bukietach wpisy Canal Sur Andalucía i Canal 24 Horas z 11 156 V (SID 30505 i 30520); zachowano działające referencje na 10 847 V. Nie usuwano France 24 na podstawie automatycznego alarmu ani nie przebudowywano pozostałych emisji Movistar+ na podstawie pojedynczego raportu i testów.
-- **16°E i 23,5°E:** dostępne wykazy nie potwierdziły nowych zmian do publikacji.
-- Nie znaleziono nowszej, potwierdzonej zmiany numeracji satelitarnej CANAL+, Polsat Box i Orange.
+- **Astra 19,2°E:** usunięto zakończone kopie SD **Movistar Plus, Vamos 2 i Liga de Campeones** z 11 097 V (SID 30088, 30073 i 30075) oraz **#Vamos i Deportes 2** z 11 156 V (SID 30515 i 30521). Wersje HD zostały w obu listach. Nie wstawiano do list emisji testowych nadających pod częścią zwolnionych identyfikatorów.
+- **Hot Bird 13°E, Eutelsat 16°E i Astra 23,5°E:** dostępne wykazy nie potwierdziły nowych zmian wymagających wydania. Nie stwierdzono nowszej, potwierdzonej zmiany numeracji satelitarnej CANAL+, Polsat Box i Orange.
+- **Do sprawdzenia w kolejnych kontrolach:** nowe raporty SatIndex o SAT.2, wedotv Movies i zmianach oznaczeń CNN i DOKUSAT. Bez zmian referencji na podstawie tych zgłoszeń. Nie wyłączono trwających emisji przed terminem.
 
-Źródła: [KingOfSat](https://en.kingofsat.info/news), [SatIndex](https://www.satindex.de/update.php), [TELEGOLD](https://www.telegold.de/umschalten/), [Nowsat](https://nowsat.info/canal-sur-andalucia-y-canal-24-horas-cambian-de-frecuencia-en-astra-1/), [Vhannibal](https://www.vhannibal.net/), [CANAL+](https://media.pl.canalplus.com/), [Polsat Box, lista SAT](https://api.plus.pl/file/regulations_lp/cp/noweepg/30-11-2026/uk%C5%82ad_kana%C5%82%C3%B3w_telewizja_satelitarna_polsat_box_01.12.2026.pdf), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+Źródła: [KingOfSat](https://en.kingofsat.info/news), [Mundoplus](https://www.mundoplus.tv/tv-digital/movistar-plus-acelera-la-transformacion-de-su-television-por-satelite-con-los-primeros-apagados-en-sd/), [SatIndex](https://www.satindex.de/update.php), [Vhannibal](https://www.vhannibal.net/), [Astra – CNN](https://astra.de/aktuelles/aenderungen-bei-cnn), [DOKUSAT](https://www.dokusat.de/umschalten/), [CANAL+](https://media.pl.canalplus.com/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
 
 ### Aktualizacja IPTV i kamer (14.12.2026)
 
