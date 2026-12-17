@@ -10,6 +10,10 @@ Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwier
 | Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+. | 17.12.2026 | 17.12.2026 |
 | Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+. | 17.12.2026 | 17.12.2026 |
 
+### Przywrócenie TVP (17.12.2026)
+
+We wszystkich trzech wariantach jako pierwszy bukiet IPTV wraca **AIO-IPTV TVP**: 42 unikalne wpisy zachowane z wersji sprzed przebudowy, w tym 16 regionów TVP3, kanały tematyczne i transmisje. Źródło: AIO TVP Live na tunerze (127.0.0.1:17989); konieczny działający lokalny serwis. Nie przywrócono duplikatów Streamlink ani archiwalnych nieaktywnych emisji. Dostępność transmisji wymaga testu na tunerze.
+
 ### Poprawka wydania (15.12.2026)
 
 We wszystkich trzech wariantach usunięto bukiet „AIO - TEST/Techniczne” po zgłoszeniu awarii. Pozostałe bukiety, dane kanałów satelitarnych, IPTV, kamery i radio są bez zmian.

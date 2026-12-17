@@ -11,8 +11,8 @@
     "id": "polska_13e_aio_panel",
     "name": "Polska 13E",
     "author": "AIO Team",
-    "version": "2026-12-15",
-    "description": "15.12.2026: usunięto bukiet AIO - TEST/Techniczne po zgłoszeniu awarii. Pozostałe kanały i bukiety, w tym IPTV, kamery oraz radio, bez zmian.",
+    "version": "2026-12-17",
+    "description": "15.12.2026: usunięto bukiet AIO - TEST/Techniczne po zgłoszeniu awarii. Pozostałe kanały i bukiety, w tym IPTV, kamery oraz radio, bez zmian. Przywrócono AIO-IPTV TVP jako pierwszy bukiet IPTV (42 pozycje, w tym 16 TVP3). Wymaga działającego AIO TVP Live na tunerze, port 17989; emisje nie były ponownie testowane.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_AIO_Panel.zip"
   },
   {
@@ -20,7 +20,7 @@
     "name": "Polska 13E 19.2E",
     "author": "AIO Team",
     "version": "2026-12-17",
-    "description": "17.12.2026: Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+ z 11 097 V i 11 156 V. Wersje HD pozostają. Źródła: KingOfSat, Mundoplus.",
+    "description": "17.12.2026: Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+ z 11 097 V i 11 156 V. Wersje HD pozostają. Źródła: KingOfSat, Mundoplus. Przywrócono AIO-IPTV TVP jako pierwszy bukiet IPTV (42 pozycje, w tym 16 TVP3). Wymaga działającego AIO TVP Live na tunerze, port 17989; emisje nie były ponownie testowane.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_AIO_Panel.zip"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Polska 13E 19.2E 16E 23E",
     "author": "AIO Team",
     "version": "2026-12-17",
-    "description": "17.12.2026: Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+ z 11 097 V i 11 156 V. Wersje HD pozostają. Źródła: KingOfSat, Mundoplus.",
+    "description": "17.12.2026: Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+ z 11 097 V i 11 156 V. Wersje HD pozostają. Źródła: KingOfSat, Mundoplus. Przywrócono AIO-IPTV TVP jako pierwszy bukiet IPTV (42 pozycje, w tym 16 TVP3). Wymaga działającego AIO TVP Live na tunerze, port 17989; emisje nie były ponownie testowane.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip"
   },
   {
@@ -86,76 +86,6 @@
     "version": "2026-11-27",
     "description": "Lista Hotbird-Astra UHD.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/jakitaki_2x1uhd_2026-11-27.zip"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - Muzyczne",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.iptv-muzyczne-azman.tv",
-    "bouquet_id": "userbouquet.iptv-muzyczne-azman.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - Okru VK",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.iptv-okru-vk-azman.tv",
-    "bouquet_id": "userbouquet.iptv-okru-vk-azman.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - PL Regionalne YT",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.iptv-pl-regionalne-yt-radio-azman.tv",
-    "bouquet_id": "userbouquet.iptv-pl-regionalne-yt-radio-azman.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - TVP",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.iptv-tvp-azman.tv",
-    "bouquet_id": "userbouquet.iptv-tvp-azman.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - Xiaomi TV",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.iptv-xiaomi-tv-pl-azman.tv",
-    "bouquet_id": "userbouquet.iptv-xiaomi-tv-pl-azman.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - YT Artflix",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.iptv-yt-artflix-pl-azman.tv",
-    "bouquet_id": "userbouquet.iptv-yt-artflix-pl-azman.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - Kamery Internetowe",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.kamery-internetowe-pl-azman.tv",
-    "bouquet_id": "userbouquet.kamery-internetowe-pl-azman.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - Kamery Toya",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.kamery-toya-rysiek_52.tv",
-    "bouquet_id": "userbouquet.kamery-toya-rysiek_52.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - Stacje Radiowe ZET",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.polskie-stacje-radiowe-zet71.tv",
-    "bouquet_id": "userbouquet.iptv-polskie-stacje-radiowe-zet71.tv"
-  },
-  {
-    "type": "BOUQUET",
-    "name": "Bukiet Azman - Rakuten TV",
-    "author": "Azman",
-    "url": "https://raw.githubusercontent.com/azman26/azmanIPTVsettings/main/userbouquet.rakuten_tv_pl.tv",
-    "bouquet_id": "userbouquet.rakuten_tv_pl.tv"
   },
   {
     "id": "community_21c88420860d43eaa3ad654aa65b7929",
