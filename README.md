@@ -18,8 +18,12 @@ Wybierz listę według satelitów, które odbiera Twój tuner. Jeśli odbierasz 
 
 ### Aktualizacje list AIO Team
 
-Te trzy listy sprawdzamy codziennie o **03:00 czasu polskiego**. Nowe wydanie publikujemy, gdy potwierdzimy zmiany. Datę ostatniego wydania i krótką listę zmian znajdziesz w [statusie nocnych kontroli AIO Team](docs/status-list-aio.md), a na tunerze w bukiecie **AIO - Aktualne zmiany**.
+Te trzy listy sprawdzamy codziennie o **00:00 czasu polskiego**. Nowe wydanie publikujemy, gdy potwierdzimy zmiany. Datę ostatniego wydania i krótką listę zmian znajdziesz w [statusie nocnych kontroli AIO Team](docs/status-list-aio.md), a na tunerze w bukiecie **AIO - Aktualne zmiany**.
+
+### AIO-IPTV TVP — wymagany dodatek
+
+Pierwszy bukiet IPTV w każdej liście AIO Team zawiera 42 wpisy TVP. Oryginalny lokalny dodatek [AIO TVP Live 1.0.0](addons/aio-tvp-live/README.md) z 22.11.2026 jest ponownie dostępny bez opłat. Wybierz IPK lub DEB, zainstaluj na tunerze, zrestartuj GUI. Dostępność anten i audycji zależy od nadawcy.
 
 ## Listy innych autorów
 
-[Przejrzyj archiwum list](archives/). Wybierz zestaw pasujący do Twojej anteny i kieruj się nazwą, datą oraz opisem wydania danego autora. Harmonogram o **03:00** dotyczy wyłącznie list AIO Team.
+[Przejrzyj archiwum list](archives/). Wybierz zestaw pasujący do Twojej anteny i kieruj się nazwą, datą oraz opisem wydania danego autora. Harmonogram o **00:00** dotyczy wyłącznie list AIO Team.
