@@ -2,13 +2,13 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
-**Kontrola nocna: 17.12.2026, 00:00 czasu polskiego.**
+**Kontrola nocna: 18.12.2026, 00:00 czasu polskiego.**
 
-| Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów |
+| Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
 | --- | --- | --- | --- |
-| Hot Bird 13°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 15.12.2026 | 14.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+. | 17.12.2026 | 17.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: usunięto pięć zakończonych emisji SD Movistar+. | 17.12.2026 | 17.12.2026 |
+| Hot Bird 13°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 17.12.2026 | 14.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: dodano SAT.2 (test FTA), wedotv Movies zastąpił Astra Demo, oznaczono starsze emisje CNN i odświeżono nazwę DOKUSAT SD NEU. | 18.12.2026 | 18.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: dodano SAT.2 (test FTA), wedotv Movies zastąpił Astra Demo, oznaczono starsze emisje CNN i odświeżono nazwę DOKUSAT SD NEU. | 18.12.2026 | 18.12.2026 |
 
 ### Przywrócenie TVP (17.12.2026)
 
@@ -20,11 +20,10 @@ We wszystkich trzech wariantach usunięto bukiet „AIO - TEST/Techniczne” po 
 
 ### Wynik kontroli
 
-- **Astra 19,2°E:** usunięto zakończone kopie SD **Movistar Plus, Vamos 2 i Liga de Campeones** z 11 097 V (SID 30088, 30073 i 30075) oraz **#Vamos i Deportes 2** z 11 156 V (SID 30515 i 30521). Wersje HD zostały w obu listach. Nie wstawiano do list emisji testowych nadających pod częścią zwolnionych identyfikatorów.
-- **Hot Bird 13°E, Eutelsat 16°E i Astra 23,5°E:** dostępne wykazy nie potwierdziły nowych zmian wymagających wydania. Nie stwierdzono nowszej, potwierdzonej zmiany numeracji satelitarnej CANAL+, Polsat Box i Orange.
-- **Do sprawdzenia w kolejnych kontrolach:** nowe raporty SatIndex o SAT.2, wedotv Movies i zmianach oznaczeń CNN i DOKUSAT. Bez zmian referencji na podstawie tych zgłoszeń. Nie wyłączono trwających emisji przed terminem.
+- **Astra 19,2°E:** dodano niekodowany test **SAT.2 SD** na 12 545 H (SID 17510). **wedotv Movies HD** zastępuje wpis Astra Demo na 12 604 H (SID 28536, zmiana typu usługi); nie ruszano emisji Hot Bird. Oznaczono dwie nadal czynne, starsze emisje **CNN International** (11 739 V i 11 778 V); zachowano też docelową emisję na 12 344 H. Zaktualizowano nazwę serwisu **DOKUSAT SD NEU** na 12 663 H bez usuwania drugiej emisji.
+- **Hot Bird 13°E, Eutelsat 16°E i Astra 23,5°E:** nie potwierdzono nowych zmian wymagających wydania. Nie potwierdzono nowszej kolejności satelitarnej CANAL+, Polsat Box ani Orange TV SAT. IPTV, kamery i radio bez zmian.
 
-Źródła: [KingOfSat](https://en.kingofsat.info/news), [Mundoplus](https://www.mundoplus.tv/tv-digital/movistar-plus-acelera-la-transformacion-de-su-television-por-satelite-con-los-primeros-apagados-en-sd/), [SatIndex](https://www.satindex.de/update.php), [Vhannibal](https://www.vhannibal.net/), [Astra – CNN](https://astra.de/aktuelles/aenderungen-bei-cnn), [DOKUSAT](https://www.dokusat.de/umschalten/), [CANAL+](https://media.pl.canalplus.com/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+Źródła: [KingOfSat](https://en.kingofsat.net/news.php?pos=19.2E), [SatIndex](https://www.satindex.de/update.php), [Vhannibal Motor, 17.12](https://www.vhannibal.net/), [SatKurier – CNN](https://satkurier.pl/news/254559/cnn-int-konczy-transmisje-fta-z-dwoch-tp-na-19-2e.html), [DOKUSAT](https://www.dokusat.de/umschalten/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
 
 ### Aktualizacja IPTV i kamer (14.12.2026)
 
