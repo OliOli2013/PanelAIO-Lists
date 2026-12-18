@@ -12,7 +12,7 @@ Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwier
 
 ### Przywrócenie TVP (17.12.2026)
 
-We wszystkich trzech wariantach jako pierwszy bukiet IPTV wraca **AIO-IPTV TVP**: 42 unikalne wpisy zachowane z wersji sprzed przebudowy, w tym 16 regionów TVP3, kanały tematyczne i transmisje. Źródło: AIO TVP Live na tunerze (127.0.0.1:17989); konieczny działający lokalny serwis. [Oryginalne pakiety AIO TVP Live 1.0.0 i instrukcja](../addons/aio-tvp-live/README.md). Nie przywrócono duplikatów Streamlink ani archiwalnych nieaktywnych emisji. Dostępność transmisji wymaga testu na tunerze.
+We wszystkich trzech wariantach jako pierwszy bukiet IPTV wraca **AIO-IPTV TVP**: 42 unikalne wpisy zachowane z wersji sprzed przebudowy, w tym 16 regionów TVP3, kanały tematyczne i transmisje. Źródło: AIO TVP Live na tunerze (127.0.0.1:17989); konieczny działający lokalny serwis. [Instrukcja AIO TVP Live i pobieranie dla VIP](https://aio-iptv-projekt.pages.dev/plugin-aio-tvp-live). Nie przywrócono duplikatów Streamlink ani archiwalnych nieaktywnych emisji. Dostępność transmisji wymaga testu na tunerze.
 
 ### Poprawka wydania (15.12.2026)
 

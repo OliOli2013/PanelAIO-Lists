@@ -22,7 +22,7 @@ Te trzy listy sprawdzamy codziennie o **00:00 czasu polskiego**. Nowe wydanie pu
 
 ### AIO-IPTV TVP — wymagany dodatek
 
-Pierwszy bukiet IPTV w każdej liście AIO Team zawiera 42 wpisy TVP. Oryginalny lokalny dodatek [AIO TVP Live 1.0.0](addons/aio-tvp-live/README.md) z 22.11.2026 jest ponownie dostępny bez opłat. Wybierz IPK lub DEB, zainstaluj na tunerze, zrestartuj GUI. Dostępność anten i audycji zależy od nadawcy.
+Pierwszy bukiet IPTV w każdej liście AIO Team zawiera 42 pozycje, w tym 16 regionów TVP3. Do odbioru potrzebujesz działającej na tunerze wtyczki **AIO TVP Live**. [Instrukcja i pobieranie dla VIP w AIO TunerHub](https://aio-iptv-projekt.pages.dev/plugin-aio-tvp-live). Wybierz jeden pakiet dla swojego systemu i po instalacji uruchom ponownie interfejs. Dostępność transmisji zależy od nadawcy.
 
 ## Listy innych autorów
 
