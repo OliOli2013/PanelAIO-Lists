@@ -2,13 +2,13 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
-**Kontrola nocna: 18.12.2026, 00:00 czasu polskiego.**
+**Kontrola nocna: 19.12.2026, 00:00 czasu polskiego.**
 
 | Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
 | --- | --- | --- | --- |
 | Hot Bird 13°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 17.12.2026 | 14.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: dodano SAT.2 (test FTA), wedotv Movies zastąpił Astra Demo, oznaczono starsze emisje CNN i odświeżono nazwę DOKUSAT SD NEU. | 18.12.2026 | 18.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: dodano SAT.2 (test FTA), wedotv Movies zastąpił Astra Demo, oznaczono starsze emisje CNN i odświeżono nazwę DOKUSAT SD NEU. | 18.12.2026 | 18.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: dodano kodowany test SAT.2 HD, usunięto wyłączone emisje HighView i DYN Sport Mix oraz wpis DAZN Moto GP z bukietu Sport. | 19.12.2026 | 19.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: dodano kodowany test SAT.2 HD, usunięto wyłączone emisje HighView i DYN Sport Mix oraz wpis DAZN Moto GP z bukietu Sport. Astra 23,5°E: usunięto nieczynną kopię Story 4. (SID 21170). | 19.12.2026 | 19.12.2026 |
 
 ### Przywrócenie TVP (17.12.2026)
 
@@ -20,10 +20,11 @@ We wszystkich trzech wariantach usunięto bukiet „AIO - TEST/Techniczne” po 
 
 ### Wynik kontroli
 
-- **Astra 19,2°E:** dodano niekodowany test **SAT.2 SD** na 12 545 H (SID 17510). **wedotv Movies HD** zastępuje wpis Astra Demo na 12 604 H (SID 28536, zmiana typu usługi); nie ruszano emisji Hot Bird. Oznaczono dwie nadal czynne, starsze emisje **CNN International** (11 739 V i 11 778 V); zachowano też docelową emisję na 12 344 H. Zaktualizowano nazwę serwisu **DOKUSAT SD NEU** na 12 663 H bez usuwania drugiej emisji.
-- **Hot Bird 13°E, Eutelsat 16°E i Astra 23,5°E:** nie potwierdzono nowych zmian wymagających wydania. Nie potwierdzono nowszej kolejności satelitarnej CANAL+, Polsat Box ani Orange TV SAT. IPTV, kamery i radio bez zmian.
+- **Astra 19,2°E:** usunięto 10 wyłączonych emisji (DYN Sport Mix i dziewięć kanałów HighView) z 12 110 H oraz 12 nieczynnych kopii HD z 12 640 V i 12 670 V. Nie wskazujemy niepotwierdzonej częstotliwości zastępczej Serien+. Dodano odrębny **kodowany test SAT.2 HD** (11 671 H, SID 5313) w HD+; dotychczasowy test SD FTA bez zmian. SID 30057 na 11 097 V przejął **STAR Channel**: usunięto wpis DAZN Moto GP ze Sportu, a w Movistar+ zachowano dotychczasowe referencje STAR bez dodawania kolejnego dubla.
+- **Astra 23,5°E:** usunięto wyłącznie nieczynną kopię **Story 4.** (12 188 H, SID 21170). Sąsiedni Story 4 (SID 21169) oraz Story 4 CZ pozostały.
+- **Hot Bird 13°E i Eutelsat 16°E:** bez potwierdzonych zmian wymagających wydania. Nie potwierdzono nowej kolejności CANAL+, Polsat Box ani Orange TV SAT. IPTV, kamery i radio bez zmian.
 
-Źródła: [KingOfSat](https://en.kingofsat.net/news.php?pos=19.2E), [SatIndex](https://www.satindex.de/update.php), [Vhannibal Motor, 17.12](https://www.vhannibal.net/), [SatKurier – CNN](https://satkurier.pl/news/254559/cnn-int-konczy-transmisje-fta-z-dwoch-tp-na-19-2e.html), [DOKUSAT](https://www.dokusat.de/umschalten/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+Źródła: [KingOfSat – Astra](https://en.kingofsat.info/news19.2E), [SatIndex](https://www.satindex.de/update.php), [Vhannibal Motor, 18.12](https://www.vhannibal.net/), [SatKurier – HighView](https://satkurier.pl/news/254707/wielkie-wylaczenie-10-kanalow-fta-opuscilo-astre-19-2e.html), [Mundoplus – Movistar+](https://www.mundoplus.tv/tv-digital/movistar-plus-acelera-la-transformacion-de-su-television-por-satelite-con-los-primeros-apagados-en-sd/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
 
 ### Aktualizacja IPTV i kamer (14.12.2026)
 
