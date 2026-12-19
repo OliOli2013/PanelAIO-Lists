@@ -2,13 +2,13 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
-**Kontrola nocna: 19.12.2026, 00:00 czasu polskiego.**
+**Kontrola nocna: 20.12.2026, 00:00 czasu polskiego.**
 
 | Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
 | --- | --- | --- | --- |
 | Hot Bird 13°E | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 17.12.2026 | 14.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: dodano kodowany test SAT.2 HD, usunięto wyłączone emisje HighView i DYN Sport Mix oraz wpis DAZN Moto GP z bukietu Sport. | 19.12.2026 | 19.12.2026 |
-| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: dodano kodowany test SAT.2 HD, usunięto wyłączone emisje HighView i DYN Sport Mix oraz wpis DAZN Moto GP z bukietu Sport. Astra 23,5°E: usunięto nieczynną kopię Story 4. (SID 21170). | 19.12.2026 | 19.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E | Astra 19,2°E: usunięto stary wpis M+ VAMOS SD (SID 30516); wersje HD bez zmian. | 20.12.2026 | 20.12.2026 |
+| Hot Bird 13°E + Astra 19,2°E + Eutelsat 16°E + Astra 23,5°E | Astra 19,2°E: usunięto stary wpis M+ VAMOS SD (SID 30516); wersje HD bez zmian. | 20.12.2026 | 20.12.2026 |
 
 ### Przywrócenie TVP (17.12.2026)
 
@@ -18,7 +18,14 @@ We wszystkich trzech wariantach jako pierwszy bukiet IPTV wraca **AIO-IPTV TVP**
 
 We wszystkich trzech wariantach usunięto bukiet „AIO - TEST/Techniczne” po zgłoszeniu awarii. Pozostałe bukiety, dane kanałów satelitarnych, IPTV, kamery i radio są bez zmian.
 
-### Wynik kontroli
+### Wynik kontroli (20.12.2026)
+
+- **Astra 19,2°E:** SID 30516 na 11 156 V nie nadaje już M+ VAMOS SD. Usunięto stary wpis z bukietu Movistar+. W bazie DVB pozostawiono bieżącą nazwę kodowanego testu **M+ DRAMA DUPLI.**, bez dodawania go jako kolejnej pozycji. Wersje M+ VAMOS HD pozostały na swoich miejscach.
+- **Hot Bird 13°E, Eutelsat 16°E i Astra 23,5°E:** brak potwierdzonych nowych zmian wymagających wydania. Nie potwierdzono nowszej kolejności CANAL+, Polsat Box ani Orange TV SAT. IPTV, kamery i radio bez zmian.
+
+Źródła: [KingOfSat – Astra](https://en.kingofsat.info/news19.2E), [SatIndex](https://www.satindex.de/update.php), [Vhannibal Motor, 18.12](https://www.vhannibal.net/), [kolejność CANAL+](https://satkurier.pl/news/234200/lista-kanalow-canal), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
+### Wynik kontroli (19.12.2026)
 
 - **Astra 19,2°E:** usunięto 10 wyłączonych emisji (DYN Sport Mix i dziewięć kanałów HighView) z 12 110 H oraz 12 nieczynnych kopii HD z 12 640 V i 12 670 V. Nie wskazujemy niepotwierdzonej częstotliwości zastępczej Serien+. Dodano odrębny **kodowany test SAT.2 HD** (11 671 H, SID 5313) w HD+; dotychczasowy test SD FTA bez zmian. SID 30057 na 11 097 V przejął **STAR Channel**: usunięto wpis DAZN Moto GP ze Sportu, a w Movistar+ zachowano dotychczasowe referencje STAR bez dodawania kolejnego dubla.
 - **Astra 23,5°E:** usunięto wyłącznie nieczynną kopię **Story 4.** (12 188 H, SID 21170). Sąsiedni Story 4 (SID 21169) oraz Story 4 CZ pozostały.
