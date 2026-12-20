@@ -97,5 +97,21 @@
     "version": "2026-12-16",
     "description": "poprawka poprawki",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/archives/Community_21c88420860d43eaa3ad654aa65b7929.zip"
+  },
+  {
+    "id": "ai_gpt_13e",
+    "name": "AI-GPT 13E",
+    "author": "",
+    "version": "2026-12-20",
+    "description": "Hot Bird 13°E. 120 stacji TV w bukiecie głównym i 10 bukietów tematycznych. W głównym: od pozycji 10 informacje, 20 sport, 40 kino, 60 seriale, 70 dokument, 80 dzieci, 90 muzyka. Tylko SAT. Kanały kodowane wymagają uprawnień.",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/archives/AI-GPT_13E.zip"
+  },
+  {
+    "id": "pstryk_13e",
+    "name": "Pstryk 13E",
+    "author": "",
+    "version": "2026-12-20",
+    "description": "Hot Bird 13°E. 120 stacji TV i 8 dodatkowych bukietów. Pierwsze 12 pozycji to szybki przegląd: od informacji i sportu po kino, bajki i muzykę. Układ do przełączania P+ i P-. Tylko SAT. Kanały kodowane wymagają uprawnień.",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/archives/Pstryk_13E.zip"
   }
 ]
