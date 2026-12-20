@@ -2,7 +2,19 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
-**Kontrola nocna: 20.12.2026, 00:00 czasu polskiego.**
+**Kontrola wykonana wcześniej: 20.12.2026, 21:56 czasu polskiego (zamiast kontroli zaplanowanej na 21.12.2026, 00:00).**
+
+| Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
+| --- | --- | --- | --- |
+| AIO Team 13E IPTV | Bez potwierdzonych nowych zmian SAT. | 17.12.2026 | 14.12.2026 |
+| AIO Team 13E 19.2E IPTV | Bez potwierdzonych nowych zmian SAT. | 20.12.2026 | 20.12.2026 |
+| AIO Team 13E 19.2E 16E 23E IPTV | Bez potwierdzonych nowych zmian SAT. | 20.12.2026 | 20.12.2026 |
+
+Na Hot Birdzie odnotowano zmienną rozdzielczość PRIMASET 149 i krótkotrwałą transmisję techniczną, bez potwierdzonej zmiany list. Na Astrze 19,2°E informacja o możliwym wyłączeniu Canal Algérie i Algérie 3 nie potwierdziła się w bieżącym wykazie transpondera 12 552 V z pomiarem obu emisji. Na 16°E i 23,5°E nie potwierdzono nowych zmian wymagających wydania. Nie znaleziono nowszej potwierdzonej kolejności kanałów na dekoderach CANAL+, Polsat Box i Orange TV SAT. Pliki ZIP, manifest, IPTV, kamery i radio bez zmian.
+
+Źródła: [SatIndex – zmiany](https://www.satindex.de/update.php), [SatIndex – 12 552 V](https://www.satindex.de/frequenz/12552/), [KingOfSat – aktualizacje](https://en.kingofsat.info/new), [Vhannibal](https://www.vhannibal.net/), [CANAL+](https://satkurier.pl/news/234200/lista-kanalow-canal.html), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
+### Poprzednia kontrola: 20.12.2026, 00:00 czasu polskiego
 
 | Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
 | --- | --- | --- | --- |
