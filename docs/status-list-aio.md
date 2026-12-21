@@ -2,6 +2,20 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+**Kontrola nocna: 22.12.2026, 00:00 czasu polskiego.**
+
+| Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
+| --- | --- | --- | --- |
+| AIO Team 13E IPTV | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 17.12.2026 | 14.12.2026 |
+| AIO Team 13E 19.2E IPTV | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 20.12.2026 | 20.12.2026 |
+| AIO Team 13E 19.2E 16E 23E IPTV | Kontrola nocna (00:00): bez potwierdzonych zmian satelitarnych. | 20.12.2026 | 20.12.2026 |
+
+Na Astrze 19,2°E pomiar z 21.12, godz. 23:26 potwierdza obecność obu emisji algierskich na 12 552 V. Na 11 406 V SatIndex wykazał sygnał przy testowych nazwach M+ Documentales i M+ VAMOS 3; porównanie źródeł nie potwierdziło docelowej zmiany, więc pozostawiono istniejące pozycje. Dla Hot Birda 13°E, Eutelsata 16°E i Astry 23,5°E nie potwierdzono zmian wymagających wydania. Nie znaleziono nowszej potwierdzonej kolejności kanałów na dekoderach CANAL+, Polsat Box i Orange TV SAT. ZIP-y i manifest bez zmian.
+
+Źródła: [SatIndex – zmiany](https://www.satindex.de/update.php), [12 552 V](https://www.satindex.de/frequenz/12552/), [11 406 V](https://www.satindex.de/frequenz/11406/), [KingOfSat – Hot Bird](https://en.kingofsat.info/news13E), [Astra 19,2°E](https://en.kingofsat.info/news19.2E), [Eutelsat 16°E](https://en.kingofsat.info/news16E), [Astra 23,5°E](https://en.kingofsat.info/news23.5E), [Vhannibal](https://www.vhannibal.net/), [CANAL+](https://satkurier.pl/news/254427/canal-przestawia-kanaly-od-1-grudnia-miejsce-pod-eleven-extra.html), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
+### Wcześniejsza kontrola zastępująca noc 21.12.2026
+
 **Kontrola wykonana wcześniej: 20.12.2026, 21:56 czasu polskiego (zamiast kontroli zaplanowanej na 21.12.2026, 00:00).**
 
 | Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
