@@ -55,3 +55,9 @@ if __name__ == '__main__':
     for archive in archives:
         check_archive(archive)
     print('OK: %d entries, %d linked ZIPs, %d verified archives' % (len(entries), number, len(archives)))
+
+    # Live checks are opt-in, limited to the review branch for this release.
+    import os
+    if os.getenv('GITHUB_REF') == 'refs/heads/qa/aio-team-20261222':
+        from check_hls import review
+        review(ROOT)
