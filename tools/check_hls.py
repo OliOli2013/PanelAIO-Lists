@@ -51,7 +51,14 @@ def check(item):
             url, raw = fetch(url)
             data = raw.decode('utf-8-sig','replace').strip()
             if not data.startswith('#EXTM3U'):
-                return key, prefix + 'notHLS'
+                reason = 'notHLS'
+                if 'not found' in data.lower() or '404 page' in data.lower() or 'no such stream' in data.lower():
+                    reason = 'missing'
+                elif 'html' in data.lower():
+                    reason = 'webpage'
+                elif not data:
+                    reason = 'empty'
+                return key, prefix + reason
             uris = [x.strip() for x in data.splitlines() if x.strip() and not x.strip().startswith('#')]
             if not uris:
                 return key, prefix + 'empty'
@@ -59,7 +66,7 @@ def check(item):
                 if '#EXT-X-ENDLIST' in data:
                     return key, 'ended'
                 prefix = 's'
-                _, chunk = fetch(parse.urljoin(url,uris[-min(len(uris),2)]),True)
+                _, chunk = fetch(parse.urljoin(url,uris[-1]),True)
                 if len(chunk) >= 376 and ((chunk[:1]==b'G' and chunk[188:189]==b'G') or chunk[:3]==b'ID3' or chunk[4:8] in (b'styp',b'moof',b'ftyp',b'sidx',b'mdat')):
                     digest = hashlib.sha256(chunk).digest()
                     if key in samples and samples[key] == digest:
@@ -69,7 +76,7 @@ def check(item):
                 if len(chunk)>=376 and not chunk.lstrip().startswith((b'<', b'{', b'#')):
                     return key,'bytes'
                 return key,'sInvalid'
-            url = parse.urljoin(url,uris[0])
+            url = parse.urljoin(url,uris[-1])
         return key,'nested'
     except error.HTTPError as e:
         e.close()
@@ -90,7 +97,9 @@ def entries(root):
                     yield parse.unquote(line.split(':',10)[10].split(':')[0])
 
 def review(root):
-    urls = (root/'tools'/'candidates.txt').read_text().splitlines()
+    selection, *extra = (root/'tools'/'recheck.txt').read_text().splitlines()
+    ids = set(map(int,selection.split()))
+    urls = [url if i in ids else '' for i,url in enumerate(entries(root))] + extra
     print('HLS directory',len(urls),hashlib.sha256('\n'.join(urls).encode()).hexdigest(),flush=True)
     pending = [(i,url) for i,url in enumerate(urls) if url]
     for phase in ('first','repeat'):
@@ -112,4 +121,4 @@ def review(root):
             keys.sort()
             for offset in range(0,len(keys),100):
                 print('HLS',phase,status,','.join(map(str,keys[offset:offset+100])),flush=True)
-        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('media','bytes') for i in ids]
+        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('media','bytes') for i in ids if i >= 4901]
