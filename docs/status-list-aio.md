@@ -8,7 +8,7 @@ Wszystkie trzy listy mają datę **2026-12-22**. W AIO Panelu wybierz **Listy ka
 
 ### Bukiet AIO - Aktualne zmiany (22.12.2026)
 
-Na tunerze cały skrót zajmuje **cztery wiersze**. Pierwszy pokazuje wariant i datę, dwa kolejne podsumowują zmiany satelitarne, a ostatni dotyczy IPTV i kamer. W każdym wariancie zachowano miejsce bukietu na liście.
+W bukiecie widać datę i wariant listy, przykłady stacji dodanych w Polsat Box i CANAL+ oraz zmiany dla poszczególnych satelitów. Ostatnie sześć wierszy zawiera osobne podsumowania IPTV i kamer. Wariant 13E zajmuje 14 wierszy, 13E 19.2E zajmuje 15, a lista z czterema satelitami zajmuje 16. Pełny [wykaz zmian](#szczegółowy-wykaz-zmian) jest dostępny poniżej.
 
 Przy pełnej wymianie AIO Panel 18.2.4 wczytuje opis razem z całą listą. Zachowaj kopię własnych bukietów przed taką instalacją. Tryb „Aktualizuj SAT” zachowuje dotychczasowe IPTV i bukiety złożone wyłącznie z opisów, więc data widoczna w tym trybie może być wcześniejsza.
 
