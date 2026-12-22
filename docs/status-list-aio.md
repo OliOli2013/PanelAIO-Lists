@@ -8,7 +8,7 @@ Wszystkie trzy listy mają datę **2026-12-22**. W AIO Panelu wybierz **Listy ka
 
 ### Bukiet AIO - Aktualne zmiany (22.12.2026)
 
-Pierwszy wiersz po otwarciu bukietu pokazuje wariant listy i datę wydania. Poniżej znajdziesz nazwy stacji dodanych do Polsat Box i CANAL+, zmiany dla odbieranych satelitów oraz wykaz nowych kanałów IPTV i kamer. Każdy wariant ma własny plik opisu z datą w nazwie. Kolejność bukietów pozostała taka sama.
+Na tunerze cały skrót zajmuje **cztery wiersze**. Pierwszy pokazuje wariant i datę, dwa kolejne podsumowują zmiany satelitarne, a ostatni dotyczy IPTV i kamer. W każdym wariancie zachowano miejsce bukietu na liście.
 
 Przy pełnej wymianie AIO Panel 18.2.4 wczytuje opis razem z całą listą. Zachowaj kopię własnych bukietów przed taką instalacją. Tryb „Aktualizuj SAT” zachowuje dotychczasowe IPTV i bukiety złożone wyłącznie z opisów, więc data widoczna w tym trybie może być wcześniejsza.
 
@@ -32,6 +32,62 @@ Na 19,2°E poprawiono m.in. odwołania do beIN Sports Max 7–10 i regionalnych 
 Dodano m.in. dlaCiebie.tv, TVK SMNT z Nowego Tomyśla oraz kamery z Soliny, Polańczyka, Myślenic i znad jeziora Wigry. TV Imperium oraz siedem kamer otrzymały nowe adresy. We wszystkich 32 nowych i 10 poprawionych źródłach dwukrotnie potwierdzono obecność wideo.
 
 Kontrola objęła 4901 dotychczasowych adresów. Po co najmniej czterech próbach usunięto 159 adresów z błędem 404, 4 zakończone transmisje i 2 adresy z błędami DNS. Pozostawiono 454 wpisy, których odbioru nie udało się potwierdzić. W tej grupie 394 zwracały odmowę dostępu HTTP 403, a pozostałe obejmują m.in. emisje okresowe i przekroczenia czasu oczekiwania.
+
+### Szczegółowy wykaz zmian
+
+<details>
+<summary>Hot Bird 13°E — wszystkie trzy listy</summary>
+
+**Polsat Box** otrzymał 21 pozycji.
+
+- TVN 24 HD, TVN24 BiS HD, TVN Turbo HD, Disney Junior, Cartoon Network HD, Cartoonito HD i TVN Style HD.
+- WP, Romance TV HD, Ale Kino+ HD, TVN Fabuła HD, ARTE HD i TVC.
+- Viasat True Crime, TeenNick, MiniMini+ HD, teleTOON+ HD, Planete+ HD, Food Network HD, CANAL+ Kuchnia HD i CANAL+ Domo HD.
+
+**CANAL+** otrzymał 17 pozycji.
+
+- ZOOM TV, Wydarzenia 24 HD, wPolsce24, TV Republika, Polsat Doku HD, Polsat Games HD i Polsat Rodzina HD.
+- Polsat Viasat History HD, Polsat Viasat Explore HD i Polsat Viasat Nature HD.
+- STARS.TV, 4Fun.TV, 4Fun Kids, 4Fun Dance, Disco Polo Music, TV Okazje i Mango.
+
+</details>
+
+<details>
+<summary>Astra 19,2°E — oba warianty z Astrą</summary>
+
+Korekty francuskich usług objęły także franceinfo. Zaktualizowano JOYN Mediathek Austria, TELEGOLD i CNBC Europe. Poniżej podano dodatkowe przekazy.
+
+| Częstotliwość | Stacje |
+| --- | --- |
+| 11 097 V | Disney Channel, M+ Originales, AXN, STAR Channel |
+| 11 156 V | M+ Acción, M+ Drama, La 2, M+ Comedia |
+| 11 464 H | SAT.1 HD Austria, ProSieben HD Austria |
+
+</details>
+
+<details>
+<summary>Eutelsat 16°E i Astra 23,5°E — wariant z czterema satelitami</summary>
+
+Na 16°E dodano Big Brother VIP 1 i Big Brother VIP 2 z 10 762 H. Na 23,5°E w miejsce Turizam, Klan TV i Top Channel wpisano odpowiednio ZTV, KTV Zrenjanin i Tring Comedy.
+
+</details>
+
+<details>
+<summary>IPTV i kamery — wszystkie trzy listy</summary>
+
+| Kraj | Dodane kanały IPTV |
+| --- | --- |
+| Polska | dlaCiebie.tv, TVK SMNT z Nowego Tomyśla |
+| Czechy i Słowacja | Mňau TV, Polar TV, MTR – Ružomberok, Senzi TV |
+| Niemcy | Altenburg TV, DW Russian, FrankenPlus, Sachsen Eins, Niederbayern TV, Zwei Music Television |
+| Austria | KIT-TV |
+| Włochy | 50 Canale, Bergamo TV, TeleArena, Telechiara, Telemantova |
+
+Zmieniono adresy TV Imperium, 9X Jhakaas i 9X Tashan.
+
+**14 nowych kamer** obejmuje Inowrocław, Nową Rudę, Otmuchów, Stryszawę, Myślenice, Solinę, Polańczyk, jezioro Wigry z wieży w Kruszniku, dwie lokalizacje w Warszawie (PKiN i gniazdo sokołów na Żeraniu), Cabra de Mora, Torquay i dwa widoki z lądowiska Chiusdino. Zmieniono też adresy kamery w Skwierzynie i sześciu kamer na Węgrzech.
+
+</details>
 
 Bukiety **AIO - SKY DE iCam** oraz **AIO-IPTV TVP** zachowały oryginalną zawartość i miejsce w spisie. TVP pozostaje pierwszym bukietem IPTV i wymaga działającej wtyczki **AIO TVP Live**. Radio bez zmian.
 

@@ -7,6 +7,9 @@ from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
+# Marker-only bouquets cannot be paged with the ordinary up/down keys.
+AIO_MAX_ROWS = 4
+AIO_MAX_LABEL = 46
 
 
 def validate(entries):
@@ -59,10 +62,12 @@ def check_aio_info(archive, entry):
             or rows[0] != '#NAME AIO - Aktualne zmiany (' + date + ')'
             or rows[2] != '#DESCRIPTION ' + entry['name'] + ' • ' + date):
         raise ValueError('Incorrect date, variant or empty change log in ' + archive.name)
+    if len(rows[2::2]) > AIO_MAX_ROWS:
+        raise ValueError('AIO change log exceeds one page in ' + archive.name)
     for service, description in zip(rows[1::2], rows[2::2]):
         marker, sep, label = service.partition('::')
         if (not marker.startswith('#SERVICE 1:64:') or not sep or not label.strip()
-                or description != '#DESCRIPTION ' + label):
+                or len(label) > AIO_MAX_LABEL or description != '#DESCRIPTION ' + label):
             raise ValueError('Invalid AIO change log marker in ' + archive.name)
 
 
