@@ -27,8 +27,6 @@ def fetch(url, sample=False):
         if not all(ipaddress.ip_address(a[4][0]).is_global for a in socket.getaddrinfo(p.hostname,p.port or 443,type=socket.SOCK_STREAM)):
             raise ValueError()
         headers = {'User-Agent':'AIO-Team/1.0 (Enigma2 playlist verification)', 'Accept-Encoding':'identity'}
-        if sample:
-            headers['Range'] = 'bytes=0-65535'
         with locks[p.hostname]:
             try:
                 with client.open(request.Request(url,headers=headers),timeout=7) as r:
@@ -98,7 +96,7 @@ def check(item):
                 if '#EXT-X-ENDLIST' in data:
                     return key, 'ended'
                 prefix = 's'
-                _, chunk = fetch(parse.urljoin(url,uris[-min(3,len(uris))]),True)
+                _, chunk = fetch(parse.urljoin(url,uris[-min(2,len(uris))]),True)
                 if kind(chunk)=='fmp4' and '#EXT-X-MAP' in data:
                     import re
                     match=re.search(r'#EXT-X-MAP:URI="([^"]+)"',data)
@@ -114,7 +112,7 @@ def check(item):
                 if len(chunk)>=376 and not chunk.lstrip().startswith((b'<', b'{', b'#')):
                     return key,'bytes'
                 return key,'sInvalid'
-            url = parse.urljoin(url,uris[len(uris)//2])
+            url = parse.urljoin(url,uris[0])
         return key,'nested'
     except error.HTTPError as e:
         e.close()
@@ -159,4 +157,4 @@ def review(root):
             keys.sort()
             for offset in range(0,len(keys),100):
                 print('HLS',phase,status,','.join(map(str,keys[offset:offset+100])),flush=True)
-        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('video','ts','fmp4','bytes') for i in ids if i >= 4901]
+        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('v404','s404','ended','unknown') for i in ids]
