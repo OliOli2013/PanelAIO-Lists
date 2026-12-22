@@ -40,6 +40,8 @@ def fetch(url, sample=False):
                 e.close()
     raise ValueError()
 
+samples = {}
+
 def check(item):
     key, url = item
     prefix = ''
@@ -59,6 +61,10 @@ def check(item):
                 prefix = 's'
                 _, chunk = fetch(parse.urljoin(url,uris[-min(len(uris),2)]),True)
                 if len(chunk) >= 376 and ((chunk[:1]==b'G' and chunk[188:189]==b'G') or chunk[:3]==b'ID3' or chunk[4:8] in (b'styp',b'moof',b'ftyp',b'sidx',b'mdat')):
+                    digest = hashlib.sha256(chunk).digest()
+                    if key in samples and samples[key] == digest:
+                        return key, 'unchanged'
+                    samples[key] = digest
                     return key,'media'
                 if len(chunk)>=376 and not chunk.lstrip().startswith((b'<', b'{', b'#')):
                     return key,'bytes'
@@ -84,16 +90,16 @@ def entries(root):
                     yield parse.unquote(line.split(':',10)[10].split(':')[0])
 
 def review(root):
-    urls = list(entries(root))
+    urls = (root/'tools'/'candidates.txt').read_text().splitlines()
     print('HLS directory',len(urls),hashlib.sha256('\n'.join(urls).encode()).hexdigest(),flush=True)
-    pending = list(enumerate(urls))
+    pending = [(i,url) for i,url in enumerate(urls) if url]
     for phase in ('first','repeat'):
         random.Random(22).shuffle(pending)
         by_status = collections.defaultdict(list)
         if not pending:
             break
         if phase=='repeat':
-            time.sleep(20)
+            time.sleep(26)
         start = time.monotonic()
         with concurrent.futures.ThreadPoolExecutor(22) as pool:
             jobs = [pool.submit(check,item) for item in pending]
@@ -106,4 +112,4 @@ def review(root):
             keys.sort()
             for offset in range(0,len(keys),100):
                 print('HLS',phase,status,','.join(map(str,keys[offset:offset+100])),flush=True)
-        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('404','410','notHLS','dns','v404','v410','ended','empty','s404','s410','sInvalid') for i in ids]
+        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('media','bytes') for i in ids]
