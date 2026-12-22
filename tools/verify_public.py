@@ -6,7 +6,7 @@ import re
 import subprocess
 import zipfile
 
-EXPECTED = {'polska_13e_aio_panel': ['https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_AIO_Panel.zip', '0181e70bee1e8cd7fef624f40c2158f6676bce6e8c60823fc8d167da1777a633'], 'polska_13e_19e_aio_panel': ['https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_AIO_Panel.zip', '5b25fa178b40f5aeaec8e947ebff07f02619ca66ab93c75da48dd0bec123068e'], 'polska_13e_19e_16e_23e_aio_panel': ['https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip', 'ddd44dd4a51a61273f0f62e111ebb9766782b9bfc11d3a34823928e757e10d46']}
+EXPECTED = {'polska_13e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_AIO_Panel.zip', '08cf9cc93ad9dfde186cf6e228c486d10259d20c448073d5d039cb9c604b6b4c'], 'polska_13e_19e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_AIO_Panel.zip', '0a43a94ad5699d2f40fe66340200d5f64bae34d39dce1a675cb392f1cd41e5ac'], 'polska_13e_19e_16e_23e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip', 'f218f28f448c8caa756307f3718f8e2e1e442cb7258676581e565d9e78d1aa04']}
 CATALOG = "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/manifest.json"
 
 def fetch(url):
