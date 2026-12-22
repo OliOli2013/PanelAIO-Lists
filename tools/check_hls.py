@@ -28,11 +28,11 @@ def fetch(url, sample=False):
             raise ValueError()
         headers = {'User-Agent':'AIO-Team/1.0 (Enigma2 playlist verification)', 'Accept-Encoding':'identity'}
         if sample:
-            headers['Range'] = 'bytes=0-2047'
+            headers['Range'] = 'bytes=0-65535'
         with locks[p.hostname]:
             try:
                 with client.open(request.Request(url,headers=headers),timeout=7) as r:
-                    return url, r.read(2048 if sample else 196608)
+                    return url, r.read(65536 if sample else 196608)
             except error.HTTPError as e:
                 if e.code not in (301,302,303,307,308) or not e.headers.get('Location'):
                     raise
@@ -42,6 +42,35 @@ def fetch(url, sample=False):
 
 samples = {}
 
+def kind(data):
+    if b'vide' in data and (b'avc1' in data or b'hev1' in data or b'hvc1' in data):
+        return 'video'
+    if data[4:8] in (b'styp',b'moof',b'ftyp',b'sidx',b'mdat'):
+        return 'fmp4'
+    if data[:1]==b'G' and data[188:189]==b'G':
+        for offset in range(0,len(data)-188,188):
+            packet=data[offset:offset+188]
+            if packet[0]!=71 or not packet[1]&64 or not packet[3]&16:
+                continue
+            start=5+packet[4] if packet[3]&32 else 4
+            if packet[start:start+3]==bytes([0,0,1]) and 224<=packet[start+3]<=239:
+                return 'video'
+        return 'ts'
+    if data.startswith(bytes([31,139])):
+        return 'gzip'
+    if data.startswith(b'ID3'):
+        return 'id3'
+    if b'<html' in data[:2000].lower() or b'<!doctype' in data[:200].lower():
+        return 'html'
+    if data.startswith(b'{'):
+        return 'json'
+    if data.startswith(b'#EXTM3U'):
+        return 'hls'
+    if not data:
+        return 'empty'
+    return 'unknown'
+
+
 def check(item):
     key, url = item
     prefix = ''
@@ -49,9 +78,12 @@ def check(item):
         for i in range(3):
             prefix = 'v' if i else ''
             url, raw = fetch(url)
+            if kind(raw)=='gzip':
+                import zlib
+                raw = zlib.decompressobj(31).decompress(raw,196608)
             data = raw.decode('utf-8-sig','replace').strip()
             if not data.startswith('#EXTM3U'):
-                reason = 'notHLS'
+                reason = kind(raw)
                 if 'not found' in data.lower() or '404 page' in data.lower() or 'no such stream' in data.lower():
                     reason = 'missing'
                 elif 'html' in data.lower():
@@ -66,17 +98,23 @@ def check(item):
                 if '#EXT-X-ENDLIST' in data:
                     return key, 'ended'
                 prefix = 's'
-                _, chunk = fetch(parse.urljoin(url,uris[-1]),True)
+                _, chunk = fetch(parse.urljoin(url,uris[-min(3,len(uris))]),True)
+                if kind(chunk)=='fmp4' and '#EXT-X-MAP' in data:
+                    import re
+                    match=re.search(r'#EXT-X-MAP:URI="([^"]+)"',data)
+                    if match:
+                        _, init = fetch(parse.urljoin(url,match.group(1)),True)
+                        chunk = init[:8192]+chunk
                 if len(chunk) >= 376 and ((chunk[:1]==b'G' and chunk[188:189]==b'G') or chunk[:3]==b'ID3' or chunk[4:8] in (b'styp',b'moof',b'ftyp',b'sidx',b'mdat')):
                     digest = hashlib.sha256(chunk).digest()
                     if key in samples and samples[key] == digest:
                         return key, 'unchanged'
                     samples[key] = digest
-                    return key,'media'
+                    return key,kind(chunk)
                 if len(chunk)>=376 and not chunk.lstrip().startswith((b'<', b'{', b'#')):
                     return key,'bytes'
                 return key,'sInvalid'
-            url = parse.urljoin(url,uris[-1])
+            url = parse.urljoin(url,uris[len(uris)//2])
         return key,'nested'
     except error.HTTPError as e:
         e.close()
@@ -121,4 +159,4 @@ def review(root):
             keys.sort()
             for offset in range(0,len(keys),100):
                 print('HLS',phase,status,','.join(map(str,keys[offset:offset+100])),flush=True)
-        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('media','bytes') for i in ids if i >= 4901]
+        pending = [(i,urls[i]) for status,ids in by_status.items() if status in ('video','ts','fmp4','bytes') for i in ids if i >= 4901]
