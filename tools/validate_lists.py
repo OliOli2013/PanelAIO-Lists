@@ -3,7 +3,7 @@ from datetime import datetime
 import json
 from pathlib import Path
 import re
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, unquote_to_bytes, urlsplit
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,6 +37,21 @@ def validate(entries):
     return len(files)
 
 
+def check_dvb_references(data, member, archive):
+    """Reject short recording paths that crash older Enigma2 builds."""
+    for number, line in enumerate(data.splitlines(), 1):
+        if not line.startswith((b'#SERVICE 1:0:', b'#SERVICE: 1:0:')):
+            continue
+        # Enigma2 reads ten fields, then a path and an optional display name.
+        # An extra field before the trailing zeros can turn the path into "0".
+        fields = line.split(None, 1)[1].split(b':', 10)
+        if len(fields) != 11:
+            raise ValueError(f'{archive.name} {member}:{number} incomplete DVB reference')
+        path = fields[10].partition(b':')[0]
+        if len(unquote_to_bytes(path)) == 1:
+            raise ValueError(f'{archive.name} {member}:{number} one-byte DVB path')
+
+
 def check_aio_info(archive, entry):
     """Match the visible change log to the selected AIO Team variant and date."""
     variant = re.fullmatch(r'polska_(13e(?:_19e(?:_16e_23e)?)?)_aio_panel', entry.get('id', ''))
@@ -49,11 +64,12 @@ def check_aio_info(archive, entry):
     with ZipFile(archive) as z:
         candidates = []
         for member in z.infolist():
-            if not member.filename.endswith('.tv'):
+            if not member.filename.endswith(('.tv', '.radio')):
                 continue
-            with z.open(member) as f:
-                if f.read(256).lstrip().startswith(b'#NAME AIO - Aktualne zmiany'):
-                    candidates.append(member.filename)
+            data = z.read(member)
+            check_dvb_references(data, member.filename, archive)
+            if member.filename.endswith('.tv') and data[:256].lstrip().startswith(b'#NAME AIO - Aktualne zmiany'):
+                candidates.append(member.filename)
         index = z.read(prefix + 'bouquets.tv').decode('utf-8')
         refs = re.findall(r'FROM BOUQUET "([^"]+)"', index, re.I)
         if candidates != [prefix + file] or refs.count(file) != 1:

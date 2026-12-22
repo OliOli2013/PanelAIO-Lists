@@ -2,9 +2,15 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
-## Wydanie z 22.12.2026 po porannej weryfikacji
+## Wydanie z 22.12.2026
 
 Wszystkie trzy listy mają datę **2026-12-22**. W AIO Panelu wybierz **Listy kanałów**, a następnie wariant zgodny z instalacją antenową. Po instalacji datę można sprawdzić w bukiecie **AIO - Aktualne zmiany**.
+
+### Poprawka dla Hyperiona X3
+
+W drugim wierszu bukietu **AIO - Aktualne zmiany** widnieje teraz **Hyperion X3** i liczba poprawionych wpisów DVB. W wersji 13E poprawiono 5 wpisów, w 13E 19.2E poprawiono 13, a w 13E 19.2E 16E 23E poprawiono 16. Data wydania pozostaje ta sama.
+
+Usunięto nadmiarowe pole w odwołaniach do stacji. W starszych wersjach Enigmy2 mogło ono powodować przerwanie uruchamiania po restarcie tunera. W 13E dotyczyło to dwóch wpisów Telecupole oraz EBU 1 ENC, EBU 2 ENC i EBU 3 ENC. Wszystkie kanały zachowały swoje miejsca. Poprawka nie zmienia baz kanałów, IPTV, kamer, radia ani bukietów SKY DE iCam i IPTV TVP.
 
 ### Bukiet AIO - Aktualne zmiany (22.12.2026)
 
