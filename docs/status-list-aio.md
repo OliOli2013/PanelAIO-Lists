@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 23.12.2026 (00:00 czasu polskiego)
+
+Wydanie SAT dla wszystkich trzech wariantów. Zachowano poprawkę Hyperion X3 z poprzedniego wydania. Nie zmieniano IPTV, kamer, radia internetowego ani bukietów wyłączonych z automatycznej aktualizacji.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Zmiany |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-23 | 23.12.2026 | ZAD TV i NovastarsHD |
+| 13E 19.2E IPTV | 2026-12-23 | 23.12.2026 | ZAD TV, NovastarsHD, Radio Naiz |
+| 13E 19.2E 16E 23E IPTV | 2026-12-23 | 23.12.2026 | ZAD TV, NovastarsHD, Radio Naiz |
+
+- **Hot Bird 13°E:** zakończona emisja ZAD TV (11747 H, SID 9509, TSID 5103) usunięta z dwóch miejsc w każdej liście i obu baz usług. NovasummerHD otrzymał aktualną nazwę NovastarsHD (12130 H, SID 15502, TSID 7100); referencje oraz miejsca w dwóch bukietach bez zmian. Parole di Vita ponownie nadaje na tej samej częstotliwości i ma już prawidłowy wpis.
+- **Astra 19,2°E:** NAIZ irratia przemianowano na Radio Naiz w dwóch istniejących emisjach radia satelitarnego (11068 V i 11376 V). Nie zmieniono referencji ani radia internetowego. Testy/powtórzenia Movistar+ pozostawiono do potwierdzenia docelowych emisji.
+- **16°E i 23,5°E:** porównano dostępne skany; bez nowych jednoznacznie potwierdzonych zmian do wdrożenia. Bez nowych potwierdzonych zmian kolejności satelitarnych dekoderów CANAL+, Polsat Box i Orange.
+- **Do kolejnej weryfikacji:** 11566 H Hot Bird, TSID 15300: SatIndex raportuje ONID 318 → 1, Vhannibal ma ONID 1. Ze względu na wcześniejsze powtarzające się zmiany tego identyfikatora oraz wpływ na EPG/picony pozostawiono aktualne referencje do czasu potwierdzenia trwałości.
+
+Źródła: [SatIndex, aktualizacje 22.12](https://www.satindex.de/update.php), [NovastarsHD, SID i parametry](https://www.satindex.de/channel/35842/), Vhannibal Motor 22.12.2026, [KingOfSat](https://en.kingofsat.info/new) (ostrzeżenie o opóźnieniu danych), [LyngSat](https://www.lyngsat.com/Hotbird-13G.html) (starsze dane referencyjne), [Polsat Box, kolejność](https://sklep.polsatbox.pl/noweepg). Kontrola nie obejmowała odbioru na fizycznym tunerze.
+
 ## Wydanie z 22.12.2026
 
 Wszystkie trzy listy mają datę **2026-12-22**. W AIO Panelu wybierz **Listy kanałów**, a następnie wariant zgodny z instalacją antenową. Po instalacji datę można sprawdzić w bukiecie **AIO - Aktualne zmiany**.

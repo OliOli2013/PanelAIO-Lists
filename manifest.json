@@ -12,8 +12,8 @@
     "name": "AIO Team 13E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-22",
-    "description": "Hyperion X3 - poprawiono 5 wpisów DVB. Bukiet „Aktualne zmiany” zawiera opis dla tej listy z 22.12.2026. 13°E. Uzupełniono Polsat Box o 21 stacji i CANAL+ o 17. Dodano 18 kanałów IPTV i 14 kamer. Zmieniono 10 adresów i usunięto 165 wpisów. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-23",
+    "description": "13°E: NovasummerHD zmieniono na NovastarsHD, usunięto ZAD TV po zakończeniu emisji z 11747 H. Aktualne zmiany z 23.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_AIO_Panel.zip"
   },
   {
@@ -21,8 +21,8 @@
     "name": "AIO Team 13E 19.2E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-22",
-    "description": "Hyperion X3 - poprawiono 13 wpisów DVB. Bukiet „Aktualne zmiany” zawiera opis dla tej listy z 22.12.2026. 13°E. Uzupełniono Polsat Box o 21 stacji i CANAL+ o 17. Na Astrze 19,2°E poprawiono 43 stacje francuskie. Dodano 18 kanałów IPTV i 14 kamer. Zmieniono 10 adresów i usunięto 165 wpisów. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-23",
+    "description": "13°E: NovasummerHD zmieniono na NovastarsHD, usunięto ZAD TV po zakończeniu emisji z 11747 H. 19,2°E: zmieniono nazwę satelitarnego radia NAIZ irratia na Radio Naiz na dwóch częstotliwościach. Aktualne zmiany z 23.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_AIO_Panel.zip"
   },
   {
@@ -30,8 +30,8 @@
     "name": "AIO Team 13E 19.2E 16E 23E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-22",
-    "description": "Hyperion X3 - poprawiono 16 wpisów DVB. Bukiet „Aktualne zmiany” zawiera opis dla tej listy z 22.12.2026. 13°E. Uzupełniono Polsat Box o 21 stacji i CANAL+ o 17. Na Astrze 19,2°E poprawiono 43 stacje francuskie. Dodano 2 emisje na 16°E i poprawiono 3 nazwy na 23,5°E. Dodano 18 kanałów IPTV i 14 kamer. Zmieniono 10 adresów i usunięto 165 wpisów. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-23",
+    "description": "13°E: NovasummerHD zmieniono na NovastarsHD, usunięto ZAD TV po zakończeniu emisji z 11747 H. 19,2°E: zmieniono nazwę satelitarnego radia NAIZ irratia na Radio Naiz na dwóch częstotliwościach. Aktualne zmiany z 23.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip"
   },
   {
