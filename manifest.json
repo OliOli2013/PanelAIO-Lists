@@ -12,8 +12,8 @@
     "name": "AIO Team 13E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-17",
-    "description": "15.12.2026: usunięto bukiet AIO - TEST/Techniczne po zgłoszeniu awarii. Pozostałe kanały i bukiety, w tym IPTV, kamery oraz radio, bez zmian. Przywrócono AIO-IPTV TVP jako pierwszy bukiet IPTV (42 pozycje, w tym 16 TVP3). Wymaga działającego AIO TVP Live na tunerze, port 17989; emisje nie były ponownie testowane.",
+    "version": "2026-12-22",
+    "description": "13°E. Uzupełniono Polsat Box o 21 stacji i CANAL+ o 17. Dodano 18 kanałów IPTV i 14 kamer. Zmieniono 10 adresów i usunięto 165 wpisów. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_AIO_Panel.zip"
   },
   {
@@ -21,8 +21,8 @@
     "name": "AIO Team 13E 19.2E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-20",
-    "description": "20.12.2026: Astra 19,2°E: usunięto stary wpis M+ VAMOS SD (SID 30516), obecnie kodowany test M+ DRAMA DUPLI. Wersje HD bez zmian. Źródła: KingOfSat, SatIndex, Vhannibal. Bukiet AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-22",
+    "description": "13°E. Uzupełniono Polsat Box o 21 stacji i CANAL+ o 17. Na Astrze 19,2°E poprawiono 43 stacje francuskie. Dodano 18 kanałów IPTV i 14 kamer. Zmieniono 10 adresów i usunięto 165 wpisów. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_AIO_Panel.zip"
   },
   {
@@ -30,8 +30,8 @@
     "name": "AIO Team 13E 19.2E 16E 23E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-20",
-    "description": "20.12.2026: Astra 19,2°E: usunięto stary wpis M+ VAMOS SD (SID 30516), obecnie kodowany test M+ DRAMA DUPLI. Wersje HD bez zmian. Źródła: KingOfSat, SatIndex, Vhannibal. Bukiet AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-22",
+    "description": "13°E. Uzupełniono Polsat Box o 21 stacji i CANAL+ o 17. Na Astrze 19,2°E poprawiono 43 stacje francuskie. Dodano 2 emisje na 16°E i poprawiono 3 nazwy na 23,5°E. Dodano 18 kanałów IPTV i 14 kamer. Zmieniono 10 adresów i usunięto 165 wpisów. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://github.com/OliOli2013/PanelAIO-Lists/raw/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip"
   },
   {

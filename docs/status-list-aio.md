@@ -2,6 +2,37 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Wydanie z 22.12.2026 po porannej weryfikacji
+
+Wszystkie trzy listy mają datę **2026-12-22**. W AIO Panelu wybierz **Listy kanałów**, a następnie wariant zgodny z instalacją antenową. Po instalacji datę można sprawdzić w bukiecie **AIO - Aktualne zmiany**.
+
+| Wariant | Zmiany satelitarne |
+| --- | --- |
+| [13E IPTV](../archives/Polska_13E_AIO_Panel.zip) | Na końcu Polsat Box dopisano 21 stacji, a w CANAL+ 17. Poprawiono typy usług ACISPORT TV HD i Super! |
+| [13E 19.2E IPTV](../archives/Polska_13E_19E_AIO_Panel.zip) | Zmiany z 13°E oraz korekty 43 francuskich stacji w 108 miejscach. Dodano 8 równoległych przekazów Movistar+ i 2 austriackie HD. Usunięto 12 starych wpisów ALT_ i Olympia TV. Z bukietów wycofano też 7 nienazwanych wpisów z 12 363 V. |
+| [13E 19.2E 16E 23E IPTV](../archives/Polska_13E_19E_16E_23E_AIO_Panel.zip) | Zmiany z 13°E i 19,2°E oraz dwie emisje Big Brother VIP na 16°E. Na 23,5°E zaktualizowano nazwy ZTV, KTV Zrenjanin i Tring Comedy. |
+
+W Polsat Box doszły m.in. TVN 24 HD, TVN24 BiS HD, Cartoon Network HD i TVN Fabuła HD, a w CANAL+ m.in. Wydarzenia 24 HD, TV Republika i Polsat Doku HD. Uzupełnienia korzystają z istniejących usług Hot Birda. Zachowano pozycje wcześniejszych wpisów w obu bukietach oraz przypisania EPG. Numeracja AIO może się różnić od numeracji dekoderów operatorów. Bukiet Orange Polska pozostaje bez zmian.
+
+Na 19,2°E poprawiono m.in. odwołania do beIN Sports Max 7–10 i regionalnych stacji France 3. Cztery dotychczasowe blokady rodzicielskie przeniesiono na aktualne identyfikatory tych samych stacji. Liczba blokad się nie zmieniła.
+
+### IPTV i kamery w każdej paczce
+
+| Rodzaj | Przed | Dodane | Zmienione adresy | Usunięte | Po |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| IPTV bez chronionego bukietu TVP i radia | 3619 | 18 | 3 | 80 | 3557 |
+| Kamery | 1282 | 14 | 7 | 85 | 1211 |
+
+Dodano m.in. dlaCiebie.tv, TVK SMNT z Nowego Tomyśla oraz kamery z Soliny, Polańczyka, Myślenic i znad jeziora Wigry. TV Imperium oraz siedem kamer otrzymały nowe adresy. We wszystkich 32 nowych i 10 poprawionych źródłach dwukrotnie potwierdzono obecność wideo.
+
+Kontrola objęła 4901 dotychczasowych adresów. Po co najmniej czterech próbach usunięto 159 adresów z błędem 404, 4 zakończone transmisje i 2 adresy z błędami DNS. Pozostawiono 454 wpisy, których odbioru nie udało się potwierdzić. W tej grupie 394 zwracały odmowę dostępu HTTP 403, a pozostałe obejmują m.in. emisje okresowe i przekroczenia czasu oczekiwania.
+
+Bukiety **AIO - SKY DE iCam** oraz **AIO-IPTV TVP** zachowały oryginalną zawartość i miejsce w spisie. TVP pozostaje pierwszym bukietem IPTV i wymaga działającej wtyczki **AIO TVP Live**. Radio bez zmian.
+
+Parametry satelitarne porównano z [wykazem Polsat Box](https://mr-orbita.pl/tabele/cp/), [wykazem CANAL+](https://mr-orbita.pl/tabele/canal/), [bazą DVB z 20 grudnia](https://github.com/oe-alliance/oe-alliance-settings/commit/2974d66799b223d97d6fff4a8f73d64c2ec336ca), [SatIndex](https://www.satindex.de/update.php) i [KingOfSat](https://en.kingofsat.info/news23.5E). Kontrole [dotychczasowych strumieni](https://github.com/OliOli2013/PanelAIO-Lists/actions/runs/50996029361), [próbek wideo](https://github.com/OliOli2013/PanelAIO-Lists/actions/runs/50998617821) i [ponowne próby](https://github.com/OliOli2013/PanelAIO-Lists/actions/runs/50998954700) wykonano z serwerów testowych. Odbiór na fizycznym tunerze i dostępność z polskiej sieci mogą się różnić.
+
+## Historia kontroli przed wydaniem
+
 **Kontrola nocna: 22.12.2026, 00:00 czasu polskiego.**
 
 | Lista | Wynik kontroli | Ostatnie wydanie | Ostatnia zmiana kanałów SAT |
