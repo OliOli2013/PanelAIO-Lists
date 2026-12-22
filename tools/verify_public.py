@@ -6,7 +6,7 @@ import re
 import subprocess
 import zipfile
 
-EXPECTED = {'polska_13e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_AIO_Panel.zip', '08cf9cc93ad9dfde186cf6e228c486d10259d20c448073d5d039cb9c604b6b4c'], 'polska_13e_19e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_AIO_Panel.zip', '0a43a94ad5699d2f40fe66340200d5f64bae34d39dce1a675cb392f1cd41e5ac'], 'polska_13e_19e_16e_23e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip', 'f218f28f448c8caa756307f3718f8e2e1e442cb7258676581e565d9e78d1aa04']}
+EXPECTED = {'polska_13e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_AIO_Panel.zip', '35310d4fa8cea9f818d52964af8ff2179727ac99152b06e7b74419479e2dae9f'], 'polska_13e_19e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_AIO_Panel.zip', '3c401bb61583668c2518f3f7dd335a615dd753803a3226ba4f5e351c2cc83d16'], 'polska_13e_19e_16e_23e_aio_panel': ['https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip', 'adad442d2a9bc6e9a16a2381c23b1a63421bb3d6836614cddb57d3ec6897520c']}
 CATALOG = "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/manifest.json"
 
 def fetch(url):
@@ -32,8 +32,8 @@ def verify():
                 notes = archive.read('etc/enigma2/'+name).decode('utf-8-sig').splitlines()
                 infos.append((name,notes[0],sum(line.startswith('#DESCRIPTION ') for line in notes)))
         print('DOWNLOADED', key, len(data), checksum, 'match', checksum==digest, infos, flush=True)
-        if checksum!=digest or len(infos)!=1 or '22.12.2026' not in infos[0][1]:
+        if checksum!=digest or len(infos)!=1 or '22.12.2026' not in infos[0][1] or infos[0][2] != 4:
             problems.append(key+' archive')
     if problems:
         raise RuntimeError('Check again: '+str(problems))
-    print('OK: 3 AIO Team archives match catalogue, checksums and titles')
+    print('OK: 3 AIO Team archives match catalogue, checksums, titles and four-row summaries')
