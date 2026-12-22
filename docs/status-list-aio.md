@@ -6,6 +6,12 @@ Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwier
 
 Wszystkie trzy listy mają datę **2026-12-22**. W AIO Panelu wybierz **Listy kanałów**, a następnie wariant zgodny z instalacją antenową. Po instalacji datę można sprawdzić w bukiecie **AIO - Aktualne zmiany**.
 
+### Bukiet AIO - Aktualne zmiany (22.12.2026)
+
+Pierwszy wiersz po otwarciu bukietu pokazuje wariant listy i datę wydania. Poniżej znajdziesz nazwy stacji dodanych do Polsat Box i CANAL+, zmiany dla odbieranych satelitów oraz wykaz nowych kanałów IPTV i kamer. Każdy wariant ma własny plik opisu z datą w nazwie. Kolejność bukietów pozostała taka sama.
+
+Przy pełnej wymianie AIO Panel 18.2.4 wczytuje opis razem z całą listą. Zachowaj kopię własnych bukietów przed taką instalacją. Tryb „Aktualizuj SAT” zachowuje dotychczasowe IPTV i bukiety złożone wyłącznie z opisów, więc data widoczna w tym trybie może być wcześniejsza.
+
 | Wariant | Zmiany satelitarne |
 | --- | --- |
 | [13E IPTV](../archives/Polska_13E_AIO_Panel.zip) | Na końcu Polsat Box dopisano 21 stacji, a w CANAL+ 17. Poprawiono typy usług ACISPORT TV HD i Super! |

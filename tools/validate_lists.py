@@ -1,4 +1,5 @@
 """Local and CI validation of the AIO Team channel list catalogue."""
+from datetime import datetime
 import json
 from pathlib import Path
 import re
@@ -27,8 +28,42 @@ def validate(entries):
                 or name != Path(name).name or not name.endswith('.zip')
                 or name in files or not (ROOT/'archives'/name).is_file()):
             raise ValueError('Missing, duplicate or invalid ZIP: ' + name)
+        check_aio_info(ROOT/'archives'/name, entry)
         files.add(name)
     return len(files)
+
+
+def check_aio_info(archive, entry):
+    """Match the visible change log to the selected AIO Team variant and date."""
+    variant = re.fullmatch(r'polska_(13e(?:_19e(?:_16e_23e)?)?)_aio_panel', entry.get('id', ''))
+    if not variant:
+        return
+    issued = datetime.strptime(entry['version'], '%Y-%m-%d')
+    date = issued.strftime('%d.%m.%Y')
+    file = 'userbouquet.aio_zmiany_%s_%s.tv' % (variant[1], issued.strftime('%Y%m%d'))
+    prefix = 'etc/enigma2/'
+    with ZipFile(archive) as z:
+        candidates = []
+        for member in z.infolist():
+            if not member.filename.endswith('.tv'):
+                continue
+            with z.open(member) as f:
+                if f.read(256).lstrip().startswith(b'#NAME AIO - Aktualne zmiany'):
+                    candidates.append(member.filename)
+        index = z.read(prefix + 'bouquets.tv').decode('utf-8')
+        refs = re.findall(r'FROM BOUQUET "([^"]+)"', index, re.I)
+        if candidates != [prefix + file] or refs.count(file) != 1:
+            raise ValueError('Missing, duplicate or unlinked AIO change log in ' + archive.name)
+        rows = z.read(prefix + file).decode('utf-8').splitlines()
+    if (len(rows) < 5 or len(rows) % 2 != 1
+            or rows[0] != '#NAME AIO - Aktualne zmiany (' + date + ')'
+            or rows[2] != '#DESCRIPTION ' + entry['name'] + ' • ' + date):
+        raise ValueError('Incorrect date, variant or empty change log in ' + archive.name)
+    for service, description in zip(rows[1::2], rows[2::2]):
+        marker, sep, label = service.partition('::')
+        if (not marker.startswith('#SERVICE 1:64:') or not sep or not label.strip()
+                or description != '#DESCRIPTION ' + label):
+            raise ValueError('Invalid AIO change log marker in ' + archive.name)
 
 
 def check_archive(archive):
