@@ -2,6 +2,22 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 24.12.2026 (00:00 czasu polskiego)
+
+W dostępnych źródłach nie potwierdzono nowych zmian satelitarnych po wydaniu z 23.12.2026. Archiwa ZIP i daty wydania pozostają bez zmian. Zakres weryfikacji był ograniczony: LyngSat był niedostępny, KingOfSat informuje o opóźnieniach, a najnowszy dostępny skan Vhannibal Motor nadal pochodzi z 22.12.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-23 | 23.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E IPTV | 2026-12-23 | 23.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E 16E 23E IPTV | 2026-12-23 | 23.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+
+- SatIndex: 23.12 zgłoszono tymczasowy przekaz (feed) na Hot Birdzie, nie stałą zmianę programu. KingOfSat potwierdził wcześniej usunięty ZAD TV. Na 19,2°E, 16°E i 23,5°E nie znaleziono nowej, dostatecznie potwierdzonej zmiany w dostępnych aktualizacjach. ONID 11 566 H nadal do obserwacji, bez nowego pomiaru potwierdzającego trwałość.
+- Nie znaleziono nowej obowiązującej kolejności satelitarnych list CANAL+, Polsat Box i Orange. Zapowiedziane na 01.01.2027 zmiany (m.in. Eleven Extra oraz zakończenie emisji SAT Music TV, Music Gold, Power TV i Home TV) będą weryfikowane po ich faktycznym wejściu w życie. Nie usuwano działających kanałów na podstawie zapowiedzi.
+- Nie zmieniano IPTV, kamer, radia internetowego ani bukietów wyłączonych z automatycznej aktualizacji.
+
+Źródła: [SatIndex](https://www.satindex.de/update.php), [KingOfSat](https://en.kingofsat.net/news.php), [Vhannibal Motor](https://www.vhannibal.net/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605), [SAT Kurier: zmiany MWE](https://satkurier.pl/news/254814/cztery-kanaly-mwe-znikaja-z-satelity-gdzie-je-ogladac-od-2027-roku.html) i [Eleven Extra](https://satkurier.pl/news/254812/eleven-extra-w-canal-wiadomo-kto-obejrzy-nowy-kanal-bez-doplat.html). Kontrola nie obejmowała odbioru na fizycznym tunerze.
+
 ## Kontrola nocna 23.12.2026 (00:00 czasu polskiego)
 
 Wydanie SAT dla wszystkich trzech wariantów. Zachowano poprawkę Hyperion X3 z poprzedniego wydania. Nie zmieniano IPTV, kamer, radia internetowego ani bukietów wyłączonych z automatycznej aktualizacji.
