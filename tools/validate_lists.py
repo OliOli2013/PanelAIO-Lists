@@ -53,14 +53,8 @@ def check_dvb_references(data, member, archive):
 
 
 def check_aio_info(archive, entry):
-    """Match the visible change log to the selected AIO Team variant and date."""
+    """Check DVB entries in every linked list and the change log in AIO Team lists."""
     variant = re.fullmatch(r'polska_(13e(?:_19e(?:_16e_23e)?)?)_aio_panel', entry.get('id', ''))
-    if not variant:
-        return
-    issued = datetime.strptime(entry['version'], '%Y-%m-%d')
-    date = issued.strftime('%d.%m.%Y')
-    file = 'userbouquet.aio_zmiany_%s_%s.tv' % (variant[1], issued.strftime('%Y%m%d'))
-    prefix = 'etc/enigma2/'
     with ZipFile(archive) as z:
         candidates = []
         for member in z.infolist():
@@ -70,6 +64,13 @@ def check_aio_info(archive, entry):
             check_dvb_references(data, member.filename, archive)
             if member.filename.endswith('.tv') and data[:256].lstrip().startswith(b'#NAME AIO - Aktualne zmiany'):
                 candidates.append(member.filename)
+
+        if not variant:
+            return
+        issued = datetime.strptime(entry['version'], '%Y-%m-%d')
+        date = issued.strftime('%d.%m.%Y')
+        file = 'userbouquet.aio_zmiany_%s_%s.tv' % (variant[1], issued.strftime('%Y%m%d'))
+        prefix = 'etc/enigma2/'
         index = z.read(prefix + 'bouquets.tv').decode('utf-8')
         refs = re.findall(r'FROM BOUQUET "([^"]+)"', index, re.I)
         if candidates != [prefix + file] or refs.count(file) != 1:
