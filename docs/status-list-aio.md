@@ -2,6 +2,24 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 25.12.2026 (00:00 czasu polskiego)
+
+W dostępnych danych nie potwierdzono nowych zmian referencji, nazw usług ani składu bukietów wymagających wydania ZIP. Ostatnie wydanie pozostaje z 23.12.2026. Kontrola ograniczona: najnowsza dostępna lista Vhannibal Motor nadal pochodzi z 22.12; LyngSat był niedostępny, a katalog KingOfSat ma nierówną aktualność danych.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-23 | 23.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E IPTV | 2026-12-23 | 23.12.2026 | Bez nowych potwierdzonych zmian referencji; tagesschau24 do obserwacji |
+| 13E 19.2E 16E 23E IPTV | 2026-12-23 | 23.12.2026 | Bez nowych potwierdzonych zmian referencji; tagesschau24 do obserwacji |
+
+- **13°E:** SatIndex 24.12 odnotował krótkotrwały przekaz na 11 618 H. Nie dodano tymczasowego feedu. ONID 11 566 H nadal do obserwacji; ostatni dostępny pomiar 22.12.
+- **19,2°E:** nadawca tagesschau24 zakończył regularny program informacyjny 24.12, pozostawiając komunikat dla widzów. SES zapowiada przejęcie miejsc na 11 053 H (SID 10375–10377) przez DMF 1 HD, DMF 3 HD i TELEGOLD HD od 01.01.2027. Zachowano dotychczasowe referencje do czasu potwierdzenia faktycznego uruchomienia nowych usług i ich nazw; plansza nie jest jeszcze nową stacją.
+- **16°E:** SatIndex odnotował zmianę VIDEO/PCR PID TV 3 Medias na 51 (11 387 H) bez zgłoszenia zmiany identyfikatora usługi lub transpondera. Nie wymaga to zmiany odwołania w bukiecie Enigma2. **23,5°E:** brak nowych potwierdzonych zmian do wdrożenia w dostępnych aktualizacjach. Zmiany KingOfSat z 24.12 dotyczą innych pozycji orbitalnych.
+- Nie znaleziono nowego obowiązującego wykazu kolejności satelitarnych dekoderów CANAL+, Polsat Box i Orange. Bieżące PDF Polsat Box nie było dostępne w odczycie strony. Zapowiedziane zmiany polskich kanałów na 01.01.2027 pozostają do potwierdzenia po ich wejściu w życie.
+- IPTV, kamery, radio internetowe oraz bukiety wyłączone z automatycznej aktualizacji pozostają bez zmian.
+
+Źródła: [SatIndex](https://www.satindex.de/update.php), [KingOfSat](https://en.kingofsat.net/news.php), [Vhannibal](https://www.vhannibal.net/), [ARD: zakończenie tagesschau24](https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html), [SES/Astra: nowe kanały od 1 stycznia](https://astra.de/drei-neue-hd-programme-ueber-astra-192deg-ost), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [CANAL+](https://media.pl.canalplus.com/), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605). Kontrola nie obejmowała odbioru na fizycznym tunerze.
+
 ## Kontrola nocna 24.12.2026 (00:00 czasu polskiego)
 
 W dostępnych źródłach nie potwierdzono nowych zmian satelitarnych po wydaniu z 23.12.2026. Archiwa ZIP i daty wydania pozostają bez zmian. Zakres weryfikacji był ograniczony: LyngSat był niedostępny, KingOfSat informuje o opóźnieniach, a najnowszy dostępny skan Vhannibal Motor nadal pochodzi z 22.12.
