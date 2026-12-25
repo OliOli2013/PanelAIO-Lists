@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 26.12.2026 (00:00 czasu polskiego)
+
+Wydanie SAT dla wszystkich trzech wariantów. Na Hot Birdzie poprawiono identyfikator oryginalnej sieci (ONID) transpondera 11 566 H, TSID 15300, SR 29900, FEC 3/4, DVB-S2/8PSK: z 318 na 1. SatIndex zgłosił zmianę 22.12; Vhannibal Motor z 22.12 potwierdza w lamedb ONID 1 dla sześciu usług, KingOfSat potwierdza NID 1 i ten sam TSID. Pozostałe parametry i nazwy bez zmian.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-26 | 26.12.2026 | 6 stacji, 17 poprawionych referencji |
+| 13E 19.2E IPTV | 2026-12-26 | 26.12.2026 | 6 stacji, 17 poprawionych referencji |
+| 13E 19.2E 16E 23E IPTV | 2026-12-26 | 26.12.2026 | 6 stacji, 17 poprawionych referencji |
+
+- Qatar TV HD (SID 798), TRT Arabi HD (799), TRT World HD (803), BAHRAIN TV (806), France 24 HD (francuski, 807) i France 24 HD (angielski, 808): aktualizacja kluczy w lamedb i lamedb5, 17 zwykłych referencji DVB w pięciu dotychczasowych bukietach każdego ZIP-a. Kolejność, nazwy, typ usług oraz namespace pozostają bez zmian. Poprawiono zgodność referencji potrzebnych do EPG i piconów; nie weryfikowano ich na fizycznym odbiorniku.
+- Astra 19,2°E: zgłoszenie automatycznego skanu SatIndex z 25.12 dotyczące możliwego zakończenia kilku emisji na 12 604 H nie jest samodzielnym potwierdzeniem wyłączenia. Bez zmian do czasu niezależnego potwierdzenia. Przyszłe przejęcie miejsc na 11 053 H po tagesschau24, ONE i ARD alpha oraz zapowiedziane przeniesienia polskich stacji na Hot Birdzie nadal do obserwacji.
+- 16°E i 23,5°E: brak nowych potwierdzonych zmian w dostępnych danych. LyngSat niedostępny, Vhannibal Motor nadal z 22.12, KingOfSat z nierówną aktualnością danych. Nie znaleziono nowego obowiązującego wykazu kolejności satelitarnych dekoderów CANAL+, Polsat Box i Orange; bieżący PDF Polsat Box niedostępny.
+- Nie zmieniano IPTV, kamer, radia internetowego ani bukietów wyłączonych z automatycznej aktualizacji. Pozostałe pliki bukietów i ich kolejność zachowano.
+
+Źródła: [SatIndex: 11 566 H](https://www.satindex.de/frequenz/11566/), [SatIndex: aktualizacje](https://www.satindex.de/update.php), [KingOfSat: transponder 153](https://kingofsat.tv/freqs.php?filtre=no&lim=0&ordre=date_maj&standard=All&tp=253), [KingOfSat: aktualności](https://en.kingofsat.info/new), [Vhannibal Motor](https://www.vhannibal.net/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [CANAL+](https://media.pl.canalplus.com/), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
 ## Kontrola nocna 25.12.2026 (00:00 czasu polskiego)
 
 W dostępnych danych nie potwierdzono nowych zmian referencji, nazw usług ani składu bukietów wymagających wydania ZIP. Ostatnie wydanie pozostaje z 23.12.2026. Kontrola ograniczona: najnowsza dostępna lista Vhannibal Motor nadal pochodzi z 22.12; LyngSat był niedostępny, a katalog KingOfSat ma nierówną aktualność danych.

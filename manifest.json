@@ -12,8 +12,8 @@
     "name": "AIO Team 13E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-23",
-    "description": "13°E: NovasummerHD zmieniono na NovastarsHD, usunięto ZAD TV po zakończeniu emisji z 11747 H. Aktualne zmiany z 23.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-26",
+    "description": "13°E: na 11566 H poprawiono ONID z 318 na 1 dla sześciu stacji (Qatar TV HD, TRT Arabi HD, TRT World HD, Bahrain TV i France 24 HD FR/EN), 17 referencji DVB. Aktualne zmiany z 26.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_AIO_Panel.zip"
   },
   {
@@ -21,8 +21,8 @@
     "name": "AIO Team 13E 19.2E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-23",
-    "description": "13°E: NovasummerHD zmieniono na NovastarsHD, usunięto ZAD TV po zakończeniu emisji z 11747 H. 19,2°E: zmieniono nazwę satelitarnego radia NAIZ irratia na Radio Naiz na dwóch częstotliwościach. Aktualne zmiany z 23.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-26",
+    "description": "13°E: na 11566 H poprawiono ONID z 318 na 1 dla sześciu stacji (Qatar TV HD, TRT Arabi HD, TRT World HD, Bahrain TV i France 24 HD FR/EN), 17 referencji DVB. Aktualne zmiany z 26.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_AIO_Panel.zip"
   },
   {
@@ -30,8 +30,8 @@
     "name": "AIO Team 13E 19.2E 16E 23E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-23",
-    "description": "13°E: NovasummerHD zmieniono na NovastarsHD, usunięto ZAD TV po zakończeniu emisji z 11747 H. 19,2°E: zmieniono nazwę satelitarnego radia NAIZ irratia na Radio Naiz na dwóch częstotliwościach. Aktualne zmiany z 23.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2026-12-26",
+    "description": "13°E: na 11566 H poprawiono ONID z 318 na 1 dla sześciu stacji (Qatar TV HD, TRT Arabi HD, TRT World HD, Bahrain TV i France 24 HD FR/EN), 17 referencji DVB. Aktualne zmiany z 26.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip"
   },
   {
