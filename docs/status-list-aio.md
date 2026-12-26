@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 27.12.2026 (00:00 czasu polskiego)
+
+W dostępnych danych nie potwierdzono nowych zmian wymagających wydania ZIP. Wszystkie trzy listy pozostają w wydaniu z 26.12.2026. Porównano najnowszy dostępny skan Vhannibal Motor z 24.12.2026 (lamedb), aktualności SatIndex do 26.12 oraz KingOfSat. Kontrola ograniczona dostępnością i aktualnością źródeł: LyngSat niedostępny, wykaz usunięć KingOfSat niedostępny, aktualny PDF Polsat Box niedostępny.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-26 | 26.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E IPTV | 2026-12-26 | 26.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E 16E 23E IPTV | 2026-12-26 | 26.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+
+- **13°E:** SatIndex 25.12 podaje aktualną nazwę Sender Neu Jerusalem (11 179 H, SID 4910, TSID 13300). Nazwa i referencja są już prawidłowe w obu bazach i dwóch bukietach każdego wariantu; zmiana PCR PID nie wymaga zmiany referencji. Dwa nowe przekazy 26.12 są tymczasowymi feedami. Nie potwierdzono zakończenia starych emisji Eleven Sports ani wcześniejszego wyłączenia kanałów MWE; zapowiedzi na styczeń nadal do obserwacji.
+- **19,2°E:** wedotv Movies jest już na aktualnej referencji SID 28536 (12 604 H) w obu wariantach. Automatyczne zgłoszenie możliwego zakończenia siedmiu innych usług na tym transponderze pozostaje bez wystarczającego niezależnego potwierdzenia. Planowane zmiany na 11 053 H od 01.01.2027 pozostają do weryfikacji po faktycznym uruchomieniu.
+- **23,5°E:** wycofane 26.12 emisje STORY4 HU oraz STORY4 HU. na 12 344 H nie występują w aktualnym archiwum. Zachowano odrębną usługę Story 4 (SID 21169, 12 188 H), dostępną w trzech dotychczasowych bukietach. Tymczasowego Test3 na 12 110 H nie dodano. **16°E:** brak nowych potwierdzonych zmian referencji.
+- Nie znaleziono nowego obowiązującego wykazu kolejności satelitarnych dekoderów CANAL+, Polsat Box ani Orange TV SAT. Nie zmieniano IPTV, kamer, radia internetowego ani bukietów wyłączonych z automatycznej aktualizacji.
+
+Źródła: [SatIndex](https://www.satindex.de/update.php), [SatIndex: 11 179 H](https://www.satindex.de/frequenz/11179/), [SatIndex: 12 604 H](https://www.satindex.de/frequenz/12604/), [KingOfSat](https://en.kingofsat.info/new), [Vhannibal Motor](https://www.vhannibal.net/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [CANAL+](https://media.pl.canalplus.com/), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605). Kontrola nie obejmowała odbioru na fizycznym tunerze.
+
 ## Kontrola nocna 26.12.2026 (00:00 czasu polskiego)
 
 Wydanie SAT dla wszystkich trzech wariantów. Na Hot Birdzie poprawiono identyfikator oryginalnej sieci (ONID) transpondera 11 566 H, TSID 15300, SR 29900, FEC 3/4, DVB-S2/8PSK: z 318 na 1. SatIndex zgłosił zmianę 22.12; Vhannibal Motor z 22.12 potwierdza w lamedb ONID 1 dla sześciu usług, KingOfSat potwierdza NID 1 i ten sam TSID. Pozostałe parametry i nazwy bez zmian.
