@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 28.12.2026 (00:00 czasu polskiego)
+
+W dostępnych aktualizacjach do 27.12 nie potwierdzono nowych zmian wymagających wydania archiwów ZIP. Wszystkie trzy listy mają nadal datę wydania 26.12.2026. Potwierdzono zgodność identyfikatorów plików ZIP z poprzednią kontrolą. Dostępność źródeł jest częściowa: LyngSat niedostępny, Vhannibal Motor nadal z 24.12.2026, aktualizacja wykazów pozycji orbitalnych KingOfSat nierównomierna; bieżący wykaz zmian i usunięć KingOfSat był dostępny.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-26 | 26.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E IPTV | 2026-12-26 | 26.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E 16E 23E IPTV | 2026-12-26 | 26.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+
+- **13°E:** SatIndex 27.12 odnotował zmianę rozdzielczości PRIMASET 149 (12 577 H) oraz tymczasowy przekaz na 12 610 V. Nie ma dowodu zmiany identyfikatora usługi; feedu nie dodano. Na transponderze 10 796 V wykaz nadal zawiera dotychczasowe emisje Eleven Sports 1–4, CANAL+ 1 HD i kanałów MWE. Nie potwierdzono wcześniejszego zakończenia emisji. Eleven Extra pozostaje przed zapowiedzianym regularnym startem 01.01.2027.
+- **19,2°E:** 27.12 Die Neue Zeit TV przejściowo zmienił rozdzielczość na SD i ponownie na HD. Nie potwierdzono zmiany referencji. Zgłoszenie możliwych wyłączeń na 12 604 H nadal nie ma niezależnego potwierdzenia. Zachowano dotychczasowe pozycje i oczekiwanie na faktyczne zmiany styczniowe.
+- **16°E i 23,5°E:** najnowsze dostępne wykazy nie wskazują nowych zmian do wdrożenia po poprzedniej kontroli. Wykaz usunięć KingOfSat nie zawiera nowej potwierdzonej zmiany w zakresie trzech list.
+- Odczytano także oficjalny PDF Polsat Box (stan 01.12.2026), wykaz CANAL+ w SAT Kurier (stan 22.12.2026) i wykaz Orange TV SAT (stan 01.10.2024). Nie potwierdzono nowszej obowiązującej kolejności satelitarnych dekoderów. Nie zmieniano IPTV, kamer, radia internetowego ani bukietów wyłączonych z automatycznej aktualizacji.
+
+Źródła: [SatIndex](https://www.satindex.de/update.php), [10 796 V](https://www.satindex.de/frequenz/10796/), [12 604 H](https://www.satindex.de/frequenz/12604/), [KingOfSat: zmiany](https://en.kingofsat.info/new), [usunięcia](https://en.kingofsat.info/removed.php), [Vhannibal Motor](https://www.vhannibal.net/), [Polsat Box, PDF 01.12](https://api.plus.pl/file/regulations_lp/cp/noweepg/30-11-2026/uk%C5%82ad_kana%C5%82%C3%B3w_telewizja_satelitarna_polsat_box_01.12.2026.pdf), [CANAL+](https://satkurier.pl/news/234200/lista-kanalow-canal.html), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605), [Eleven Extra](https://satkurier.pl/news/254812/eleven-extra-w-canal-wiadomo-kto-obejrzy-nowy-kanal-bez-doplat.html). Kontrola nie obejmowała odbioru na fizycznym tunerze.
+
 ## Kontrola nocna 27.12.2026 (00:00 czasu polskiego)
 
 W dostępnych danych nie potwierdzono nowych zmian wymagających wydania ZIP. Wszystkie trzy listy pozostają w wydaniu z 26.12.2026. Porównano najnowszy dostępny skan Vhannibal Motor z 24.12.2026 (lamedb), aktualności SatIndex do 26.12 oraz KingOfSat. Kontrola ograniczona dostępnością i aktualnością źródeł: LyngSat niedostępny, wykaz usunięć KingOfSat niedostępny, aktualny PDF Polsat Box niedostępny.
