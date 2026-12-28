@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 29.12.2026 (cykl 00:00 czasu polskiego)
+
+Wydanie SAT dla wszystkich trzech wariantów. Usunięto nieaktualny duplikat CANAL+ Seriale HD z 10 796 V (SID 15753) w bukiecie AIO - Uzupełnienia SAT oraz odpowiadający mu rekord w obu formatach bazy. SatIndex i KingOfSat potwierdzają zakończenie tej emisji 28–29.11.2026; aktualna emisja 11 278 V (SID 13008, TSID 400, ONID 318) pozostaje na swoim miejscu.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-29 | 29.12.2026 | Usunięto nieaktualny duplikat |
+| 13E 19.2E IPTV | 2026-12-29 | 29.12.2026 | Usunięto nieaktualny duplikat |
+| 13E 19.2E 16E 23E IPTV | 2026-12-29 | 29.12.2026 | Usunięto nieaktualny duplikat |
+
+- **13°E:** bieżący wykaz KingOfSat potwierdza CANAL+ Seriale HD na 11 278 V. W archiwum Vhannibal Motor z 28.12 pozostał również stary rekord, mimo wcześniejszego potwierdzenia zakończenia emisji przez oba źródła. Nie importowano tego duplikatu. Pozostawiono pozostałe emisje 10 796 V: nie ma potwierdzenia wcześniejszego wyłączenia Eleven Sports, CANAL+ 1 HD ani kanałów MWE. Nowy przekaz 11 187 V to tymczasowy feed.
+- **19,2°E:** KingOfSat (28.12) zgłosił wyłączenie 12 634 H, lecz dokładna strona SatIndex wskazuje odbiór 28.12 o 20:01, a wcześniejszy odczyt wskazywał 27.12. Źródła są rozbieżne. Nie usuwano transpondera ani usług. Także na 12 604 H brak potwierdzenia pełnego zakończenia emisji. Zmiany styczniowe pozostają do weryfikacji po faktycznym uruchomieniu/wyłączeniu.
+- **16°E, 23,5°E:** w dostępnych wykazach nie potwierdzono nowych zmian wymagających wydania. Nie stwierdzono nowszej potwierdzonej kolejności dekoderów operatorów. Nie zmieniano IPTV, kamer, radia ani bukietów wyłączonych z automatycznej aktualizacji.
+- Walidacja wszystkich ZIP-ów, referencji i indeksów oraz testy lokalne zakończone pomyślnie. Pozostałe pliki bukietów zachowano bez zmian. Nie testowano odbioru na fizycznym tunerze.
+
+Źródła: [SatIndex: stara emisja CANAL+ Seriale HD](https://www.satindex.de/channel/40208/), [KingOfSat: historia](https://es.kingofsat.tv/channelhistory.php?ch=13804), [aktualna emisja](https://en.kingofsat.tv/detail-canalplusseriale-hd), [SatIndex: aktualizacje](https://www.satindex.de/update.php), [12 634 H](https://www.satindex.de/frequenz/12633/), [12 604 H](https://www.satindex.de/frequenz/12604/), [KingOfSat: zmiany](https://en.kingofsat.net/new.php), [usunięcia](https://en.kingofsat.info/removed.php), [Vhannibal Motor](https://www.vhannibal.net/).
+
 ## Kontrola nocna 28.12.2026 (00:00 czasu polskiego)
 
 W dostępnych aktualizacjach do 27.12 nie potwierdzono nowych zmian wymagających wydania archiwów ZIP. Wszystkie trzy listy mają nadal datę wydania 26.12.2026. Potwierdzono zgodność identyfikatorów plików ZIP z poprzednią kontrolą. Dostępność źródeł jest częściowa: LyngSat niedostępny, Vhannibal Motor nadal z 24.12.2026, aktualizacja wykazów pozycji orbitalnych KingOfSat nierównomierna; bieżący wykaz zmian i usunięć KingOfSat był dostępny.
