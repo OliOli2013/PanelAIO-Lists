@@ -1,0 +1,82 @@
+[
+  {
+    "id": "aio_world_pl",
+    "bouquet_id": "userbouquet.aio_world_pl.tv",
+    "name": "AIO – IPTV Polska",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/pl.m3u",
+    "count": 9,
+    "sha256": "0a019e0146e02e1767f4940303769267e02ad78b97364a3ec3a00e387aac741a"
+  },
+  {
+    "id": "aio_world_pol",
+    "bouquet_id": "userbouquet.aio_world_pol.tv",
+    "name": "AIO – IPTV Po polsku",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/pol.m3u",
+    "count": 9,
+    "sha256": "0a019e0146e02e1767f4940303769267e02ad78b97364a3ec3a00e387aac741a"
+  },
+  {
+    "id": "aio_world_music",
+    "bouquet_id": "userbouquet.aio_world_music.tv",
+    "name": "AIO – IPTV Muzyka",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/music.m3u",
+    "count": 48,
+    "sha256": "44bb33b47d39cdad4118751cc0214afd9d873d1945c1c5f87917410b7ac52638"
+  },
+  {
+    "id": "aio_world_documentary",
+    "bouquet_id": "userbouquet.aio_world_documentary.tv",
+    "name": "AIO – IPTV Dokumentalne",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/documentary.m3u",
+    "count": 6,
+    "sha256": "aa5a7276382e6e68b5179d1d54abad3fc3c9356b09a76429cdb52d911c84a9dd"
+  },
+  {
+    "id": "aio_world_news",
+    "bouquet_id": "userbouquet.aio_world_news.tv",
+    "name": "AIO – IPTV Informacje",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/news.m3u",
+    "count": 49,
+    "sha256": "f88c3a02c61721548758813eac880b1fa8aaf82587c16a86d8004af71aa62974"
+  },
+  {
+    "id": "aio_world_kids",
+    "bouquet_id": "userbouquet.aio_world_kids.tv",
+    "name": "AIO – IPTV Dla dzieci",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/kids.m3u",
+    "count": 12,
+    "sha256": "4ada6f50130d1ae2ec3298ffe5b975253c35b95021ed108bdb640113c9e21625"
+  },
+  {
+    "id": "aio_world_europe",
+    "bouquet_id": "userbouquet.aio_world_europe.tv",
+    "name": "AIO – IPTV Europa",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/europe.m3u",
+    "count": 229,
+    "sha256": "3bd1220825caa4879115e9d043ea878416ef77291996151a07243c3ba04a76e3"
+  },
+  {
+    "id": "aio_world_world",
+    "bouquet_id": "userbouquet.aio_world_world.tv",
+    "name": "AIO – IPTV Świat",
+    "author": "AIO Team",
+    "type": "M3U",
+    "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/world.m3u",
+    "count": 509,
+    "sha256": "3d12a79d4dbe42ba8381a70bec67076b83bf14882bde831c569ad0be616da4e8"
+  }
+]

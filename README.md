@@ -27,3 +27,7 @@ Pierwszy bukiet IPTV w każdej liście AIO Team zawiera 42 pozycje, w tym 16 reg
 ## Listy innych autorów
 
 [Przejrzyj archiwum list](archives/). Wybierz zestaw pasujący do Twojej anteny i kieruj się nazwą, datą oraz opisem wydania danego autora. Harmonogram o **00:00** dotyczy wyłącznie list AIO Team.
+
+## Baza wspólna dla wtyczek
+
+[AIO Channel Database](database/README.md) zawiera indeks stacji, warianty logo, konfigurację programu TV i osobne bukiety IPTV.

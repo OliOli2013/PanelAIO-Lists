@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<channels>
+  <channel site="programtv.onet.pl" site_id="13-ulica-hd-509" lang="pl" xmltv_id="AIO.13UlicaHD.pl">13 Ulica HD</channel>
+  <channel site="programtv.onet.pl" site_id="axn-hd-286" lang="pl" xmltv_id="AIO.AXNHD.pl">AXN HD</channel>
+  <channel site="programtv.onet.pl" site_id="cinemax2-hd-56" lang="pl" xmltv_id="AIO.Cinemax2HD.pl">Cinemax2 HD</channel>
+  <channel site="programtv.onet.pl" site_id="nicktoons-hd-631" lang="pl" xmltv_id="AIO.NicktoonsHD.pl">Nicktoons HD</channel>
+  <channel site="programtv.onet.pl" site_id="polsat-news-2-hd-671" lang="pl" xmltv_id="AIO.PolsatNews2HD.pl">Polsat News 2 HD</channel>
+  <channel site="programtv.onet.pl" site_id="sci-fi-hd-628" lang="pl" xmltv_id="AIO.SciFiHD.pl">SCI FI HD</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-bialystok-5" lang="pl" xmltv_id="TVP3Bialystok.pl@SD">TVP 3 Białystok</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-bydgoszcz-378" lang="pl" xmltv_id="TVP3Bydgoszcz.pl@SD">TVP 3 Bydgoszcz</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-gdansk-386" lang="pl" xmltv_id="TVP3Gdansk.pl@SD">TVP 3 Gdańsk</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-gorzow-wielkopolski-342" lang="pl" xmltv_id="TVP3GorzowWielkopolski.pl@SD">TVP 3 Gorzów Wielkopolski</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-katowice-394" lang="pl" xmltv_id="TVP3Katowice.pl@SD">TVP 3 Katowice</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-kielce-475" lang="pl" xmltv_id="TVP3Kielce.pl@SD">TVP 3 Kielce</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-krakow-403" lang="pl" xmltv_id="TVP3Krakow.pl@SD">TVP 3 Kraków</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-lodz-416" lang="pl" xmltv_id="TVP3Lodz.pl@SD">TVP 3 Łódź</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-lublin-409" lang="pl" xmltv_id="TVP3Lublin.pl@SD">TVP 3 Lublin</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-olsztyn-339" lang="pl" xmltv_id="TVP3Olsztyn.pl@SD">TVP 3 Olsztyn</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-opole-335" lang="pl" xmltv_id="TVP3Opole.pl@SD">TVP 3 Opole</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-poznan-425" lang="pl" xmltv_id="TVP3Poznan.pl@SD">TVP 3 Poznań</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-rzeszow-433" lang="pl" xmltv_id="TVP3Rzeszow.pl@SD">TVP 3 Rzeszów</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-szczecin-440" lang="pl" xmltv_id="TVP3Szczecin.pl@SD">TVP 3 Szczecin</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-warszawa-446" lang="pl" xmltv_id="TVP3Warszawa.pl@SD">TVP 3 Warszawa</channel>
+  <channel site="programtv.onet.pl" site_id="tvp-3-wroclaw-454" lang="pl" xmltv_id="TVP3Wroclaw.pl@SD">TVP 3 Wrocław</channel>
+</channels>
