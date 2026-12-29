@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 30.12.2026 (cykl 00:00 czasu polskiego)
+
+W dostępnych aktualizacjach do 29.12 nie potwierdzono nowych zmian wymagających wydania archiwów ZIP. Wszystkie trzy listy zachowują wydanie z 29.12.2026. Potwierdzono identyczne identyfikatory Git trzech ZIP-ów względem zweryfikowanego wydania 29.12; nowe pliki wspólnej bazy nie zmieniły tych archiwów. Kontrola ograniczona dostępnością i aktualnością źródeł: LyngSat niedostępny, najnowszy wykaz Vhannibal Motor z 28.12, nierównomierna aktualność wykazów KingOfSat. Nie wykonywano pomiarów na odbiorniku.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-29 | 29.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E IPTV | 2026-12-29 | 29.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+| 13E 19.2E 16E 23E IPTV | 2026-12-29 | 29.12.2026 | Bez nowych potwierdzonych zmian w dostępnych danych |
+
+- **13°E:** SatIndex 29.12 zgłosił tymczasowy przekaz na 11 058 H, którego nie dodano. PRIMASET 149 wrócił do rozdzielczości SD 28.12; nie potwierdzono zmiany typu DVB ani identyfikatorów. W wykazie 10 796 V nadal figurują poprzednie emisje Eleven Sports i CANAL+ 1 HD oraz stacje MWE. Zapowiedzianych zmian noworocznych nie wdrażano przed ich potwierdzeniem.
+- **19,2°E:** Die Neue Zeit TV zmienił rozdzielczość na SD 29.12; brak potwierdzonej zmiany identyfikatorów DVB. KingOfSat nadal wskazuje wyłączenie 12 634 H z 28.12, podczas gdy odczyty SatIndex wskazywały odbiór po tej dacie (w tym odczyt 29.12 godz. 14:26, 13 dB; obecnie dostępna wersja strony pokazuje 28.12 godz. 20:01). Nie potwierdzono trwałego wyłączenia poszczególnych usług. Nadawca TELEGOLD zapowiada wyłączenie starej częstotliwości 31.12, a start dodatkowego TELEGOLD HD na 11 053 H, SID 10377, od 01.01. Nie usuwano całego transpondera; odrębna częstotliwość 12 604 H również wymaga potwierdzenia zmian.
+- **16°E i 23,5°E:** w dostępnych aktualizacjach nie znaleziono nowych potwierdzonych zmian do wdrożenia. KingOfSat 28.12 potwierdził wycofanie 4! Story TV SID 21170, którego nie było już w zweryfikowanym wydaniu. Zachowano odrębną usługę Story 4 SID 21169.
+- Polsat Box: dostępny PDF z 01.12.2026; CANAL+: komunikaty operatora i wcześniejsze zmiany numeracji; Orange TV SAT: wykaz z 01.10.2024. Nie potwierdzono nowszego obowiązującego porządku dekoderów satelitarnych. Nie zmieniano manifestu, IPTV, kamer, radia ani bukietów wyłączonych z automatycznej aktualizacji.
+
+Źródła: [SatIndex](https://www.satindex.de/update.php), [10 796 V](https://www.satindex.de/frequenz/10796/), [12 634 H](https://www.satindex.de/frequenz/12633/), [12 604 H](https://www.satindex.de/frequenz/12604/), [KingOfSat: zmiany](https://en.kingofsat.net/new.php), [usunięcia](https://en.kingofsat.info/removed.php), [23,5°E](https://en.kingofsat.net/news23.5E), [Vhannibal](https://www.vhannibal.net/), [TELEGOLD: zmiana częstotliwości](https://www.telegold.de/umschalten/), [TELEGOLD HD](https://www.telegold.de/telegold-hd/), [Polsat Box, PDF 01.12](https://api.plus.pl/file/regulations_lp/cp/noweepg/30-11-2026/uk%C5%82ad_kana%C5%82%C3%B3w_telewizja_satelitarna_polsat_box_01.12.2026.pdf), [CANAL+](https://media.pl.canalplus.com/), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
 ## Kontrola nocna 29.12.2026 (cykl 00:00 czasu polskiego)
 
 Wydanie SAT dla wszystkich trzech wariantów. Usunięto nieaktualny duplikat CANAL+ Seriale HD z 10 796 V (SID 15753) w bukiecie AIO - Uzupełnienia SAT oraz odpowiadający mu rekord w obu formatach bazy. SatIndex i KingOfSat potwierdzają zakończenie tej emisji 28–29.11.2026; aktualna emisja 11 278 V (SID 13008, TSID 400, ONID 318) pozostaje na swoim miejscu.
