@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "channels": 31596,
-  "with_logo": 30204,
+  "channels": 31610,
+  "with_logo": 30208,
   "poland": 374,
   "playlists": 433,
   "bouquets": {
@@ -14,5 +14,5 @@
     "aio_world_europe": 229,
     "aio_world_world": 509
   },
-  "sha256": "afc85bd69b4cc9d46126c0a61fcba33de986ca9a4081066090667100cbbdf314"
+  "sha256": "e5a48590b09a784e79fa33a5b7ef1eb0fe65cc2e0ef783e7b374ea44d56076fb"
 }
