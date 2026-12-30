@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 31.12.2026 (cykl 00:00 czasu polskiego)
+
+W dostępnych aktualizacjach do 30.12 nie uzyskano pełnego potwierdzenia nowych referencji wymagających wydania archiwów ZIP. Wszystkie trzy listy zachowują wydanie z 29.12.2026. Potwierdzono sumy SHA-256 wszystkich trzech ZIP-ów względem tego wydania. Najnowszy pobrany skan Vhannibal Motor pochodzi z 29.12; LyngSat niedostępny, część wykazów ma wcześniejsze daty. Nie wykonywano pomiarów na odbiorniku.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-29 | 29.12.2026 | Bez nowych w pełni potwierdzonych referencji |
+| 13E 19.2E IPTV | 2026-12-29 | 29.12.2026 | Bez nowych w pełni potwierdzonych referencji |
+| 13E 19.2E 16E 23E IPTV | 2026-12-29 | 29.12.2026 | Bez nowych w pełni potwierdzonych referencji |
+
+- **13°E:** KingOfSat 30.12 zgłosił uruchomienie niekodowanej stacji AL24 News International (AL24 NEWS HD), 11 034 V, SID 1710. Automatyczny skan SatIndex zgłosił możliwą emisję o tej samej częstotliwości. Nie ma jeszcze aktualnego odczytu typu usługi DVB; skan Vhannibal 29.12 i trzy obecne bazy nie zawierają tego SID-u na tym transponderze. Dodanie pozostaje do weryfikacji poprawnej referencji, bez zgadywania. Tymczasowego przekazu 12 706 H nie dodano. Na 10 796 V nadal figurują poprzednie emisje; na 10 758 V wykaz z 29.12 nadal pokazuje test17011. Nie wyprzedzano zmian Eleven Extra, Eleven Sports, CANAL+ 1 HD i kanałów MWE. CANAL+ 4K Ultra HD na 11 278 V: dotychczasowe trzy warianty bez zmian.
+- **19,2°E:** dokładny wykaz SatIndex 12 634 H ma datę sygnału 30.12 (13 dB, 14 usług), nowszą niż zgłoszenie wyłączenia KingOfSat z 28.12. TELEGOLD zapowiada wyłączenie 31.12; brak potwierdzenia poszczególnych zakończonych emisji. Nie usuwano całego transpondera ani nie powielano istniejącej emisji Shop LC HD. Na 12 604 H ostatnia dostępna data sygnału to 29.12. Pozostałe zmiany noworoczne do potwierdzenia po faktycznym wejściu w życie.
+- **16°E i 23,5°E:** dostępne wykazy nie wskazują nowych potwierdzonych zmian; wariant z czterema satelitami pozostaje bez zmian.
+- Porównano dostępny PDF Polsat Box z 01.12, aktualności CANAL+ oraz wykaz Orange TV SAT. Nie znaleziono nowej obowiązującej kolejności satelitarnych dekoderów. Nowe informacje o Eleven Extra dotyczą startu 01.01 i nie potwierdzają jeszcze numerów pozycji satelitarnych Polsat Box. Zachowano IPTV, kamery, radio oraz bukiety wyłączone z automatycznej aktualizacji.
+
+Źródła: [SatIndex](https://www.satindex.de/update.php), [11 034 V](https://www.satindex.de/frequenz/11034/), [10 796 V](https://www.satindex.de/frequenz/10796/), [10 758 V](https://www.satindex.de/frequenz/10758/), [12 634 H](https://www.satindex.de/frequenz/12633/), [12 604 H](https://www.satindex.de/frequenz/12604/), [KingOfSat 13°E](https://en.kingofsat.net/news13E), [19,2°E](https://en.kingofsat.net/news19.2E), [16°E](https://en.kingofsat.net/news16E), [23,5°E](https://en.kingofsat.net/news23.5E), [usunięcia](https://en.kingofsat.info/removed.php), [Vhannibal Motor](https://www.vhannibal.net/), [TELEGOLD](https://www.telegold.de/umschalten/), [Polsat Box, PDF 01.12](https://api.plus.pl/file/regulations_lp/cp/noweepg/30-11-2026/uk%C5%82ad_kana%C5%82%C3%B3w_telewizja_satelitarna_polsat_box_01.12.2026.pdf), [CANAL+](https://media.pl.canalplus.com/), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
 ## Kontrola nocna 30.12.2026 (cykl 00:00 czasu polskiego)
 
 W dostępnych aktualizacjach do 29.12 nie potwierdzono nowych zmian wymagających wydania archiwów ZIP. Wszystkie trzy listy zachowują wydanie z 29.12.2026. Potwierdzono identyczne identyfikatory Git trzech ZIP-ów względem zweryfikowanego wydania 29.12; nowe pliki wspólnej bazy nie zmieniły tych archiwów. Kontrola ograniczona dostępnością i aktualnością źródeł: LyngSat niedostępny, najnowszy wykaz Vhannibal Motor z 28.12, nierównomierna aktualność wykazów KingOfSat. Nie wykonywano pomiarów na odbiorniku.
