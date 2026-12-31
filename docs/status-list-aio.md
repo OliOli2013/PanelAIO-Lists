@@ -2,6 +2,23 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 01.01.2027 (cykl 00:00 czasu polskiego)
+
+Wydanie dwóch wariantów z Astrą 19,2°E: na 11 244 H zmieniono nadawaną nazwę LILO.TV na DOKUSAT 2SD. SatIndex i Spaceman TV Portal potwierdzają nową identyfikację 31.12.2026. SID 13222, TSID 1003, ONID 1, parametry i dotychczasowe referencje pozostają bez zmian. Zmieniono tylko nazwę w obu bazach i dwa istniejące opisy (FTA Astra oraz HD+ Deutschland) w każdym ZIP-ie. Nie oznacza to potwierdzenia docelowej ramówki: niezależny raport wskazuje nadal telezakupy i dotychczasowe EPG. Inne emisje DOKUSAT pozostawiono.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2026-12-29 | 29.12.2026 | Bez nowych w pełni potwierdzonych referencji w dostępnych danych |
+| 13E 19.2E IPTV | 2027-01-01 | 01.01.2027 | Zmiana nazwy LILO.TV → DOKUSAT 2SD |
+| 13E 19.2E 16E 23E IPTV | 2027-01-01 | 01.01.2027 | Zmiana nazwy LILO.TV → DOKUSAT 2SD |
+
+- **13°E:** AL24 NEWS HD na 11 034 V (SID 1710) potwierdzony w dwóch źródłach, ale brak odczytu typu usługi DVB; nie dodano na podstawie samej rozdzielczości obrazu. Na 10 758 V w wykazie z 31.12 nadal test17011, pomimo EPG Eleven Extra. Ostatnie dostępne dane dla 10 796 V z 31.12 nadal zawierają stare emisje Eleven Sports, CANAL+ 1 HD i MWE. Nie potwierdzono ich rzeczywistego wyłączenia po północy.
+- **19,2°E:** SatIndex 31.12 wskazuje nadal sygnał 12 634 H (13 dB, 14 usług), mimo wcześniejszego raportu KingOfSat. Brak świeżego potwierdzenia wyłączenia po północy; pozostawiono transponder i poszczególne usługi, stare CNN, pozostałe zmiany noworoczne do potwierdzenia. Nie zmieniano parametrów na podstawie zapowiedzi.
+- **16°E / 23,5°E:** brak nowych potwierdzonych zmian w dostępnych wykazach. Vhannibal Motor nadal 29.12; LyngSat niedostępny, wykazy mają nierówną aktualność. Nie wykonywano pomiarów na odbiorniku.
+- CANAL+ i Orange TV SAT: brak nowego potwierdzonego układu dekoderów; pozycje Eleven Extra w Polsat Box (225/325/825) podano w komunikacie o starcie, brak aktualnego potwierdzenia DVB, nie dodano aplikacji IPTV ani duplikatów. Zachowano pozostałe pliki bukietów bajtowo, w tym IPTV, kamery, radio i sekcje wyłączone z automatyzacji. Walidator wszystkich ZIP-ów oraz 4 testy lokalne zakończyły się poprawnie.
+
+Źródła: [SatIndex: 11 244 H](https://www.satindex.de/frequenz/11244/), [SatIndex: zmiany](https://www.satindex.de/update.php), [Spaceman TV Portal, 31.12](https://spaceman-tvportal.de/), [11 034 V](https://www.satindex.de/frequenz/11034/), [10 796 V](https://www.satindex.de/frequenz/10796/), [10 758 V](https://www.satindex.de/frequenz/10758/), [12 634 H](https://www.satindex.de/frequenz/12633/), [KingOfSat 13°E](https://en.kingofsat.net/news13E), [19,2°E](https://en.kingofsat.net/news19.2E), [16°E](https://en.kingofsat.net/news16E), [23,5°E](https://en.kingofsat.net/news23.5E), [Vhannibal](https://www.vhannibal.net/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [pozycje Eleven Extra](https://tvpolsat.info/news/76403/eleven-extra-dolacza-do-polsat-box-i-polsat-box-go/), [CANAL+](https://media.pl.canalplus.com/), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
 ## Kontrola nocna 31.12.2026 (cykl 00:00 czasu polskiego)
 
 W dostępnych aktualizacjach do 30.12 nie uzyskano pełnego potwierdzenia nowych referencji wymagających wydania archiwów ZIP. Wszystkie trzy listy zachowują wydanie z 29.12.2026. Potwierdzono sumy SHA-256 wszystkich trzech ZIP-ów względem tego wydania. Najnowszy pobrany skan Vhannibal Motor pochodzi z 29.12; LyngSat niedostępny, część wykazów ma wcześniejsze daty. Nie wykonywano pomiarów na odbiorniku.
