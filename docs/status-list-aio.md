@@ -2,6 +2,35 @@
 
 Listy AIO Team: codziennie o 00:00 czasu polskiego publikujemy najnowsze potwierdzone zmiany satelitarne.
 
+## Kontrola nocna 02.01.2027 (cykl 00:00 czasu polskiego)
+
+Wydano wszystkie trzy warianty po noworocznych zmianach potwierdzonych w aktualnych raportach SatIndex i KingOfSat oraz referencjach z Vhannibal Motor i JakiTaki z 01.01.2027. Zachowano istniejący układ i pliki IPTV, kamer, radia internetowego i sekcji wyłączonych z automatyzacji. Nie wykonywano pomiarów na tunerze.
+
+| Wariant | Wydanie | Ostatnia zmiana SAT | Wynik |
+| --- | --- | --- | --- |
+| 13E IPTV | 2027-01-02 | 02.01.2027 | Hot Bird: migracje, nowe kanały, wyłączenia |
+| 13E 19.2E IPTV | 2027-01-02 | 02.01.2027 | Hot Bird oraz Astra: nowe nazwy, wyłączenia |
+| 13E 19.2E 16E 23E IPTV | 2027-01-02 | 02.01.2027 | Hot Bird oraz Astra; 16°E i 23,5°E bez potwierdzonych zmian |
+
+### Hot Bird 13°E (wszystkie trzy listy)
+- Eleven Extra: istniejący test17011, SID 17011, 10 758 V, nazwany zgodnie z emisją; jedna referencja w odpowiednich bukietach. Dodano do Sport i CANAL+, w CANAL+ oraz Polsat Box umieszczono za Eleven Sports 1 4K (pozycja 183 CANAL+; komunikat Polsat Box 225/325/825). Nie powielano trzech pozycji operatora. Nie potwierdzono nowej pełnej kolejności Orange TV SAT.
+- Eleven Sports 1–4: stare SID 15721–15724 z 10 796 V zastąpiono działającymi 1803, 1804, 1808, 1809 z 11 117 V; usunięto tylko wynikające z migracji martwe duplikaty. Eleven Sports 1 4K bez zmian.
+- CANAL+ 1 HD: zakończone kopie 15701 i 15751 na 10 796 V; zachowano właściwy SID 4402 na 10 719 V, w Uzupełnieniach zmieniono referencję. Mezzo: stary SID 16939 z 10 930 H zastąpiono 14240 na 11 411 H lub usunięto stary duplikat. Mezzo Live HD i CANAL+ 4K Ultra HD bez zmian.
+- Dodano AL24 NEWS HD (FTA), 11 034 V, SID 1710, TSID 12600, ONID 318, typ referencji 1 potwierdzony w świeżych listach; w obu bazach i bukietach FTA 13E i Informacyjne.
+- Usunięto zakończone emisje 10 796 V: HOME TV 15733, Music Gold 15734, Music TV 15735, POWER TV 15736, StudioMed TV 15726. Pozostawiono transponder i odrębną usługę radiową 15790, brak dowodu jej wyłączenia. Usunięto również CNBC HD 4902 (11 179 H), Al Jazeera Live 706 (12 111 V), Brazzers TV 16940 (10 930 H), zachowując inne odrębne usługi, w tym Al Jazeera Live HD 1603.
+- Na 12 466 V SID 4204 zmieniono oznaczenie Sky Cinema Christmas HD na Rocky Collection, bez zmiany referencji. Zmiana dotyczy zwykłego DVB, nie Sky DE iCam.
+
+### Astra 19,2°E (dwa warianty)
+- 11 053 H: tagesschau24 HD / ONE HD / ARD alpha HD zastąpione na tych samych SID 10375/10376/10377 przez DMF 3 HD / DMF 1 HD / TELEGOLD HD. Typ 25 oraz parametry bez zmian; dostawca SES potwierdzony w świeżych listach. DMF 3 HD przeniesiono z Informacyjnych do Filmowych; pozostałe emisje SD niezależne.
+- Nazwy INFO HD, neo HD oraz BR KLASSIK zaktualizowano zgodnie z referencjami ze skanu 01.01; bez zmiany identyfikatorów.
+- Usunięto TV1 OOE NEU (SID 13315, 11 273 H), nie austriacką odrębną usługę. Usunięto pięć zakończonych radiowych emisji DVB na 11 053 H: Die Maus, NDR Blue, NDR Info Spezial, NDR Schlager i WDR Event. Radio internetowe bez zmian.
+- Nie usuwano całego 12 634 H ani 12 604 H: aktualne obserwacje nie potwierdzają wszystkich wyłączeń. Volksmusik.TV: raport programu zastępczego, ale aktualna etykieta w Vhannibal nadal stara; zachowano klucz, również DMF/TELEGOLD SD do potwierdzenia etykiety, obie kopie CNN i sonnenklar.TV SD. DOKUSAT 2SD z 01.01 pozostaje bez zmian.
+
+### Kontrola techniczna i źródła
+Odczytano świeże Vhannibal Motor z 01.01.2027 (archiwum z 17:16), JakiTaki 01.01 oraz aktualne wykazy SatIndex/KingOfSat. LyngSat niedostępny; daty poszczególnych raportów różnią się. Pełne wykazy dekoderów Polsat Box i CANAL+ nie miały nowej potwierdzonej kompletnej numeracji; zastosowano jedynie udokumentowaną pozycję Eleven Extra względem Eleven Sports 1 4K. Nie wykonano hurtowego sortowania. Sprawdzono skład obu baz, zachowanie wszystkich niezmienianych rekordów, brak nowych osieroconych zwykłych referencji i duplikatów, CRC i kolejność plików ZIP, changelogi oraz bajtową zgodność niezmienianych bukietów. Nie gwarantuje to EPG/piconów, jeżeli nadawca lub odbiornik ich nie dostarcza.
+
+Źródła: [SatIndex, zmiany 01.01](https://www.satindex.de/update.php), [KingOfSat 13°E](https://en.kingofsat.net/news13E), [19,2°E](https://en.kingofsat.net/news19.2E), [16°E](https://en.kingofsat.net/news16E), [23,5°E](https://en.kingofsat.net/news23.5E), [AL24 NEWS HD](https://www.satindex.de/channel/40967/), [Eleven Extra](https://www.satindex.de/channel/40972/), [11 053 H](https://www.satindex.de/frequenz/11053/), [Vhannibal Motor](https://www.vhannibal.net/), [JakiTaki 01.01](https://github.com/OliOli2013/PanelAIO-Lists/blob/26d3f0fd2709b270296a1bcb3c8ade9b28a50cc1/archives/jakitaki_2x1_2027-01-01.zip), [Spaceman TV Portal](https://www.spaceman-tvportal.de/index.php), [CANAL+ zmiany numeracji](https://satkurier.pl/news/254427/canal-przestawia-kanaly-od-1-grudnia-miejsce-pod-eleven-extra.html), [pozycje Eleven Extra](https://icyfrowypolsat.pl/eleven-extra-gdzie-ogladac-lista-operatorow-pakiety-i-ceny/), [Polsat Box](https://sklep.polsatbox.pl/noweepg), [Orange TV SAT](https://nasz.orange.pl/t5/Telewizja/Lista-kana%C5%82%C3%B3w-Orange-telewizja-satelitarna/td-p/135605).
+
 ## Kontrola nocna 01.01.2027 (cykl 00:00 czasu polskiego)
 
 Wydanie dwóch wariantów z Astrą 19,2°E: na 11 244 H zmieniono nadawaną nazwę LILO.TV na DOKUSAT 2SD. SatIndex i Spaceman TV Portal potwierdzają nową identyfikację 31.12.2026. SID 13222, TSID 1003, ONID 1, parametry i dotychczasowe referencje pozostają bez zmian. Zmieniono tylko nazwę w obu bazach i dwa istniejące opisy (FTA Astra oraz HD+ Deutschland) w każdym ZIP-ie. Nie oznacza to potwierdzenia docelowej ramówki: niezależny raport wskazuje nadal telezakupy i dotychczasowe EPG. Inne emisje DOKUSAT pozostawiono.

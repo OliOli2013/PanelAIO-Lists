@@ -12,8 +12,8 @@
     "name": "AIO Team 13E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2026-12-29",
-    "description": "13°E: usunięto nieaktualny duplikat CANAL+ Seriale HD (10796 V); zachowano działającą referencję 11278 V. Aktualne zmiany z 29.12.2026. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2027-01-02",
+    "description": "13°E: Eleven Extra, migracje Eleven Sports 1–4, CANAL+ 1 HD i Mezzo, AL24 NEWS HD; usunięto zakończone emisje. Aktualne zmiany z 02.01.2027. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_AIO_Panel.zip"
   },
   {
@@ -21,8 +21,8 @@
     "name": "AIO Team 13E 19.2E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2027-01-01",
-    "description": "19.2°E: LILO.TV zmienił oznaczenie na DOKUSAT 2SD (11244 H); referencja bez zmian. Aktualne zmiany z 01.01.2027. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2027-01-02",
+    "description": "13°E: Eleven Extra, migracje Eleven Sports 1–4, CANAL+ 1 HD i Mezzo, AL24 NEWS HD; usunięto zakończone emisje. 19.2°E: DMF/TELEGOLD HD, nowe nazwy ZDF, korekty DVB radia. Aktualne zmiany z 02.01.2027. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_AIO_Panel.zip"
   },
   {
@@ -30,8 +30,8 @@
     "name": "AIO Team 13E 19.2E 16E 23E IPTV",
     "author": "",
     "catalog_author": "AIO Team",
-    "version": "2027-01-01",
-    "description": "19.2°E: LILO.TV zmienił oznaczenie na DOKUSAT 2SD (11244 H); referencja bez zmian. Aktualne zmiany z 01.01.2027. AIO-IPTV TVP wymaga AIO TVP Live.",
+    "version": "2027-01-02",
+    "description": "13°E: Eleven Extra, migracje Eleven Sports 1–4, CANAL+ 1 HD i Mezzo, AL24 NEWS HD; usunięto zakończone emisje. 19.2°E: DMF/TELEGOLD HD, nowe nazwy ZDF, korekty DVB radia. Aktualne zmiany z 02.01.2027. AIO-IPTV TVP wymaga AIO TVP Live.",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/refs/heads/main/archives/Polska_13E_19E_16E_23E_AIO_Panel.zip"
   },
   {
