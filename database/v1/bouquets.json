@@ -27,7 +27,7 @@
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/music.m3u",
     "count": 49,
-    "sha256": "c818797ea5add4a9e09b3d94320416897338d33869a93cb1a23da00073c8c660"
+    "sha256": "f925aebe15dce873455efe4e8169d3c6e7986382f821572795c287a0dda10967"
   },
   {
     "id": "aio_world_documentary",
@@ -47,7 +47,7 @@
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/news.m3u",
     "count": 50,
-    "sha256": "0a25619d76234f199e669869a29b1da03b0b2666101e5fdfbcf4416c66daa059"
+    "sha256": "2826bc649b8dddd4df47e15ce70973af01d3e0db738894149dcc5ac9013e85f0"
   },
   {
     "id": "aio_world_kids",
@@ -66,8 +66,8 @@
     "author": "AIO Team",
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/europe.m3u",
-    "count": 232,
-    "sha256": "eb2b0e26c285bd7b096a86c92d3e772c9b670eaac7dff6cfeeaf37bce57b39b6"
+    "count": 230,
+    "sha256": "3a96bad51dfed39ff0f936c0e27dc309b8b857eb2698d8208d0e270c0fd011c1"
   },
   {
     "id": "aio_world_world",
@@ -76,7 +76,7 @@
     "author": "AIO Team",
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/world.m3u",
-    "count": 512,
-    "sha256": "ce2575faca93a021bb838abb10c6d095ebf7b9010b12e7b274f5b4e029159126"
+    "count": 510,
+    "sha256": "381ab6392d70514230d53b0b772a70d1928d38e4817491e0f898997c08b1175c"
   }
 ]
