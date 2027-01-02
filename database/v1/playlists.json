@@ -1333,12 +1333,6 @@
   },
   {
     "kind": "languages",
-    "code": "ckb",
-    "name": "Central Kurdish",
-    "url": "https://iptv-org.github.io/iptv/languages/ckb.m3u"
-  },
-  {
-    "kind": "languages",
     "code": "nya",
     "name": "Chewa",
     "url": "https://iptv-org.github.io/iptv/languages/nya.m3u"
@@ -2260,18 +2254,6 @@
     "code": "bod",
     "name": "Tibetan",
     "url": "https://iptv-org.github.io/iptv/languages/bod.m3u"
-  },
-  {
-    "kind": "languages",
-    "code": "tig",
-    "name": "Tigre",
-    "url": "https://iptv-org.github.io/iptv/languages/tig.m3u"
-  },
-  {
-    "kind": "languages",
-    "code": "tir",
-    "name": "Tigrinya",
-    "url": "https://iptv-org.github.io/iptv/languages/tir.m3u"
   },
   {
     "kind": "languages",

@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "channels": 31678,
-  "with_logo": 30227,
+  "channels": 31680,
+  "with_logo": 30229,
   "poland": 374,
-  "playlists": 433,
+  "playlists": 430,
   "bouquets": {
     "aio_world_pl": 9,
     "aio_world_pol": 9,
-    "aio_world_music": 49,
+    "aio_world_music": 47,
     "aio_world_documentary": 6,
-    "aio_world_news": 50,
-    "aio_world_kids": 12,
-    "aio_world_europe": 230,
-    "aio_world_world": 510
+    "aio_world_news": 49,
+    "aio_world_kids": 11,
+    "aio_world_europe": 227,
+    "aio_world_world": 502
   },
-  "sha256": "dca75b8d7cad341d681a56ee321001897810ecb85a4da4e42170441a682d4a9a"
+  "sha256": "be168c39e2f3083d8d0d674b0a7d149ab0edfe425ae1afdb34a31a2b0e80e217"
 }

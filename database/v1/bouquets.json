@@ -26,8 +26,8 @@
     "author": "AIO Team",
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/music.m3u",
-    "count": 49,
-    "sha256": "f925aebe15dce873455efe4e8169d3c6e7986382f821572795c287a0dda10967"
+    "count": 47,
+    "sha256": "d6ea2c44998c6a09ea74bc81dcf8aa4d1c9721732cde121bccf34b27e029ea6c"
   },
   {
     "id": "aio_world_documentary",
@@ -46,8 +46,8 @@
     "author": "AIO Team",
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/news.m3u",
-    "count": 50,
-    "sha256": "2826bc649b8dddd4df47e15ce70973af01d3e0db738894149dcc5ac9013e85f0"
+    "count": 49,
+    "sha256": "e74668d8908516efc714b550de52327de31657d0fca97a4bd0769bd90dc735de"
   },
   {
     "id": "aio_world_kids",
@@ -56,8 +56,8 @@
     "author": "AIO Team",
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/kids.m3u",
-    "count": 12,
-    "sha256": "4ada6f50130d1ae2ec3298ffe5b975253c35b95021ed108bdb640113c9e21625"
+    "count": 11,
+    "sha256": "042f3e795283667681bbc097fa753fbd3f29eb3477b539cad72c8b49e22c6572"
   },
   {
     "id": "aio_world_europe",
@@ -66,8 +66,8 @@
     "author": "AIO Team",
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/europe.m3u",
-    "count": 230,
-    "sha256": "3a96bad51dfed39ff0f936c0e27dc309b8b857eb2698d8208d0e270c0fd011c1"
+    "count": 227,
+    "sha256": "257207059503e4b2b7bf270643afa26d7c2c9417554b0b5bc84ae7b1b0c92102"
   },
   {
     "id": "aio_world_world",
@@ -76,7 +76,7 @@
     "author": "AIO Team",
     "type": "M3U",
     "url": "https://raw.githubusercontent.com/OliOli2013/PanelAIO-Lists/main/database/v1/bouquets/world.m3u",
-    "count": 510,
-    "sha256": "381ab6392d70514230d53b0b772a70d1928d38e4817491e0f898997c08b1175c"
+    "count": 502,
+    "sha256": "4a872bfd0bcd19c0829e1bf4d02ae3583089f0d3c8620f7860d613792c98d0c8"
   }
 ]
